@@ -1,0 +1,39 @@
+train,epochs,seed,test,mean_m
+constant (train mean),0,0,test split (same days),85.52836825944756
+constant (train mean),0,0,5 Dec photos (another day),118.76378902807565
+ours_raw,2,0,test split (same days),62.17095263523551
+ours_raw,2,0,5 Dec photos (another day),106.95058229114863
+ours_raw,2,1,test split (same days),59.982840013903584
+ours_raw,2,1,5 Dec photos (another day),93.11348581546655
+ours_raw,2,2,test split (same days),49.407386640929566
+ours_raw,2,2,5 Dec photos (another day),95.37802879599616
+ours_raw,10,0,test split (same days),35.25674026706387
+ours_raw,10,0,5 Dec photos (another day),93.06931970967497
+ours_raw,10,1,test split (same days),35.972094912511224
+ours_raw,10,1,5 Dec photos (another day),94.30819884165373
+ours_raw,10,2,test split (same days),37.02607301924824
+ours_raw,10,2,5 Dec photos (another day),94.3341245413062
+ours_upright,2,0,test split (same days),84.71874642087276
+ours_upright,2,0,5 Dec photos (another day),93.86969526450622
+ours_upright,2,1,test split (same days),92.32811551096893
+ours_upright,2,1,5 Dec photos (another day),106.50701266627487
+ours_upright,2,2,test split (same days),76.07523914482815
+ours_upright,2,2,5 Dec photos (another day),131.17451440290014
+ours_upright,10,0,test split (same days),70.96037096712425
+ours_upright,10,0,5 Dec photos (another day),111.77822618270261
+ours_upright,10,1,test split (same days),70.32066410299636
+ours_upright,10,1,5 Dec photos (another day),118.82280597599558
+ours_upright,10,2,test split (same days),70.67680840509831
+ours_upright,10,2,5 Dec photos (another day),111.6906597303655
+toy,2,0,test split (same days),96.93694798942127
+toy,2,0,5 Dec photos (another day),74.10183198353552
+toy,2,1,test split (same days),123.19893556739109
+toy,2,1,5 Dec photos (another day),64.51195095486273
+toy,2,2,test split (same days),130.36172827595374
+toy,2,2,5 Dec photos (another day),43.68030505718635
+toy,10,0,test split (same days),119.80596845157457
+toy,10,0,5 Dec photos (another day),55.105254373535615
+toy,10,1,test split (same days),111.77835994549659
+toy,10,1,5 Dec photos (another day),63.925127203710154
+toy,10,2,test split (same days),106.34313806470915
+toy,10,2,5 Dec photos (another day),56.74998754352245

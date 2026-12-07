@@ -1,0 +1,9 @@
+{
+  "name": "G5_boq_train",
+  "csv": "train.csv",
+  "arch": "boq",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1031,
+  "dim": 12288
+}

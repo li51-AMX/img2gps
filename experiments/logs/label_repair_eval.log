@@ -1,0 +1,14 @@
+flagged 38 / 1472 photos in 11 capture points ({'1': np.int64(38)}); moved median 71 m, max 112 m
+photos with >= 1 confident cross-session match: 399
+iPhone-reported GPS error: flagged median 17.2 m vs others 14.1 m; AUC as a detector 0.78 (0.5 = chance)
+per capture point: {16: {'n': 1, 'moved': 38.0}, 17: {'n': 5, 'moved': 79.0}, 18: {'n': 1, 'moved': 84.0}, 19: {'n': 4, 'moved': 53.0}, 20: {'n': 6, 'moved': 105.0}, 21: {'n': 1, 'moved': 111.0}, 22: {'n': 1, 'moved': 112.0}, 28: {'n': 7, 'moved': 72.0}, 29: {'n': 7, 'moved': 54.0}, 45: {'n': 1, 'moved': 34.0}, 53: {'n': 4, 'moved': 62.0}}
+wrote /Users/l/CIS5190/REAL_project/experiments/G4_megaloc_all_repaired
+wrote /Users/l/CIS5190/REAL_project/experiments/G5_boq_all_repaired
+/Users/l/CIS5190/REAL_project/submission_ensemble_repaired: ARCHS=(), ORIENT_ARCH='mobilenet_v3_small', RETRIEVAL_ARCH='megaloc+boq' (gallery 1482, k=5, tau=0.02, weight=1.0), 666/666 tensors loaded by the course loader, model.pth 712.9 MB
+[submission_ensemble_frames] video_train: n=1421  mean   15.28 m  median    9.14 m  p90   31.88 m  <=25m 86%  | preprocess 1.0s, inference 455.4s (320.4 ms/img)
+[submission_ensemble_frames] video_test: n= 409  mean   11.59 m  median    8.86 m  p90   24.19 m  <=25m 91%  | preprocess 0.3s, inference 130.6s (319.2 ms/img)
+[submission_ensemble_frames]   external: n=  10  mean    0.11 m  median    0.11 m  p90    0.14 m  <=25m 100%  | preprocess 0.0s, inference 3.2s (317.7 ms/img)
+[submission_ensemble_repaired_frames] video_train: n=1421  mean   11.23 m  median    8.51 m  p90   21.57 m  <=25m 93%  | preprocess 1.3s, inference 446.8s (314.4 ms/img)
+[submission_ensemble_repaired_frames] video_test: n= 409  mean   11.58 m  median    8.90 m  p90   24.23 m  <=25m 91%  | preprocess 0.3s, inference 127.0s (310.6 ms/img)
+[submission_ensemble_repaired_frames]   external: n=  10  mean    0.00 m  median    0.00 m  p90    0.00 m  <=25m 100%  | preprocess 0.0s, inference 2.8s (281.3 ms/img)
+ALL_DONE

@@ -1,0 +1,9 @@
+{
+  "name": "G5_boq_all",
+  "csv": "all.csv",
+  "arch": "boq",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1482,
+  "dim": 12288
+}

@@ -1,0 +1,16 @@
+{
+  "name": "O1_orient",
+  "train_csv": "train.csv",
+  "val_csv": "val.csv",
+  "extra_eval": "external.csv",
+  "epochs": 10,
+  "lr": 0.001,
+  "batch_size": 64,
+  "max_rot": 10.0,
+  "workers": 2,
+  "device": "cpu",
+  "seed": 0,
+  "kind": "orient",
+  "orient_arch": "mobilenet_v3_small",
+  "n_train": 1031
+}

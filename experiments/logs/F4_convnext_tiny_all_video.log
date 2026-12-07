@@ -1,0 +1,17 @@
+[F4_convnext_tiny_all_video] convnext_tiny (27.8M params) on mps; 3599 train imgs, 112 steps/epoch
+  ep  1/15 loss 0.6903  (165s)
+  ep  2/15 loss 0.4458  (181s)
+  ep  3/15 loss 0.3472  (178s)
+  ep  4/15 loss 0.2843  (179s)
+  ep  5/15 loss 0.2571  (178s)
+  ep  6/15 loss 0.2251  (168s)
+  ep  7/15 loss 0.1887  (165s)
+  ep  8/15 loss 0.1723  (165s)
+  ep  9/15 loss 0.1477  (166s)
+  ep 10/15 loss 0.1286  (167s)
+  ep 11/15 loss 0.1151  (168s)
+  ep 12/15 loss 0.1032  (168s)
+  ep 13/15 loss 0.0931  (171s)
+  ep 14/15 loss 0.0886  (171s)
+  ep 15/15 loss 0.0850  (166s)
+[F4_convnext_tiny_all_video] done in 42.6 min -> /Users/l/CIS5190/REAL_project/experiments/F4_convnext_tiny_all_video

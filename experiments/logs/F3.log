@@ -1,0 +1,8 @@
+[F3_convnext_tiny_all_ext] convnext_tiny (27.8M params) on mps; 42866 train imgs, 1339 steps/epoch
+  ep  1/6 loss 0.4242  (1942s)
+  ep  2/6 loss 0.2442  (1941s)
+  ep  3/6 loss 0.1860  (1934s)
+  ep  4/6 loss 0.1483  (1865s)
+  ep  5/6 loss 0.1221  (1854s)
+  ep  6/6 loss 0.1090  (1927s)
+[F3_convnext_tiny_all_ext] done in 191.1 min -> /Users/l/CIS5190/REAL_project/experiments/F3_convnext_tiny_all_ext

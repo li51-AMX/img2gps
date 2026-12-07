@@ -1,0 +1,9 @@
+{
+  "name": "G1_vitb_train",
+  "csv": "train.csv",
+  "arch": "dinov2_vitb14",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1031,
+  "dim": 1536
+}

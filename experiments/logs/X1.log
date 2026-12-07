@@ -1,0 +1,33 @@
+[X1_convnext_tiny_ext] convnext_tiny (27.8M params) on mps; 41080 train imgs, 1283 steps/epoch
+    step 300/1283 loss 0.6330 (421s)
+    step 600/1283 loss 0.5381 (860s)
+    step 900/1283 loss 0.4755 (1310s)
+    step 1200/1283 loss 0.4358 (1711s)
+  ep  1/6 loss 0.4267  (1824s)  val mean 20.4 m  median 16.8 m  p90 35.3 m
+    step 300/1283 loss 0.2691 (429s)
+    step 600/1283 loss 0.2636 (833s)
+    step 900/1283 loss 0.2536 (1243s)
+    step 1200/1283 loss 0.2475 (1715s)
+  ep  2/6 loss 0.2453  (1843s)  val mean 14.0 m  median 11.2 m  p90 24.6 m
+    step 300/1283 loss 0.2028 (494s)
+    step 600/1283 loss 0.1981 (955s)
+    step 900/1283 loss 0.1939 (1393s)
+    step 1200/1283 loss 0.1895 (1821s)
+  ep  3/6 loss 0.1887  (1940s)  val mean 12.2 m  median 9.8 m  p90 20.5 m
+    step 300/1283 loss 0.1593 (439s)
+    step 600/1283 loss 0.1575 (901s)
+    step 900/1283 loss 0.1539 (1334s)
+    step 1200/1283 loss 0.1510 (1772s)
+  ep  4/6 loss 0.1503  (1890s)  val mean 9.8 m  median 7.6 m  p90 15.9 m
+    step 300/1283 loss 0.1318 (447s)
+    step 600/1283 loss 0.1277 (880s)
+    step 900/1283 loss 0.1257 (1299s)
+    step 1200/1283 loss 0.1237 (1727s)
+  ep  5/6 loss 0.1235  (1845s)  val mean 8.8 m  median 6.5 m  p90 14.9 m
+    step 300/1283 loss 0.1134 (434s)
+    step 600/1283 loss 0.1120 (860s)
+    step 900/1283 loss 0.1107 (1305s)
+    step 1200/1283 loss 0.1103 (1748s)
+  ep  6/6 loss 0.1103  (1871s)  val mean 8.4 m  median 6.0 m  p90 14.5 m
+  TEST mean 9.3 m  median 6.8 m
+[X1_convnext_tiny_ext] done in 187.3 min -> /Users/l/CIS5190/REAL_project/experiments/X1_convnext_tiny_ext

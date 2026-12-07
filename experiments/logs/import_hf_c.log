@@ -1,0 +1,134 @@
+[daihaoda/5190-img2gps] 13 shards, 5855 MB, partial=False
+    shard 1/13 done, 70 images, 0 errors, 14s
+    shard 2/13 done, 140 images, 0 errors, 23s
+    shard 3/13 done, 212 images, 0 errors, 30s
+    shard 4/13 done, 284 images, 0 errors, 34s
+    shard 5/13 done, 356 images, 0 errors, 41s
+    shard 6/13 done, 428 images, 0 errors, 46s
+    shard 7/13 done, 500 images, 0 errors, 55s
+    shard 8/13 done, 572 images, 0 errors, 64s
+    shard 9/13 done, 644 images, 0 errors, 73s
+    shard 10/13 done, 716 images, 0 errors, 83s
+    shard 11/13 done, 788 images, 0 errors, 95s
+    shard 12/13 done, 858 images, 0 errors, 109s
+    shard 13/13 done, 927 images, 0 errors, 121s
+[daihaoda/5190-img2gps] wrote 927 rows (0 errors) in 121s
+[ryanzho/img2gps] 18 shards, 9111 MB, partial=False
+    shard 1/18 done, 62 images, 0 errors, 16s
+    shard 2/18 done, 124 images, 0 errors, 26s
+    shard 3/18 done, 186 images, 0 errors, 34s
+    shard 4/18 done, 248 images, 0 errors, 44s
+    shard 5/18 done, 310 images, 0 errors, 54s
+    shard 6/18 done, 372 images, 0 errors, 64s
+    shard 7/18 done, 434 images, 0 errors, 74s
+    shard 8/18 done, 496 images, 0 errors, 82s
+    shard 9/18 done, 558 images, 0 errors, 93s
+    shard 10/18 done, 620 images, 0 errors, 102s
+    shard 11/18 done, 682 images, 0 errors, 112s
+    shard 12/18 done, 744 images, 0 errors, 122s
+    shard 13/18 done, 806 images, 0 errors, 130s
+    shard 14/18 done, 868 images, 0 errors, 137s
+    shard 15/18 done, 930 images, 0 errors, 145s
+    shard 16/18 done, 992 images, 0 errors, 157s
+    shard 17/18 done, 1054 images, 0 errors, 169s
+    shard 18/18 done, 1115 images, 0 errors, 180s
+[ryanzho/img2gps] wrote 1115 rows (0 errors) in 181s
+[AnoushkaMenon/CIS519_Image2GPS] 4 shards, 1433 MB, partial=False
+    shard 1/4 done, 93 images, 0 errors, 4s
+    shard 2/4 done, 493 images, 0 errors, 16s
+    shard 3/4 done, 833 images, 0 errors, 26s
+    shard 4/4 done, 925 images, 0 errors, 29s
+[AnoushkaMenon/CIS519_Image2GPS] wrote 925 rows (0 errors) in 30s
+[ZeHHH/img2gps] 6 shards, 3710 MB, partial=False
+    shard 1/6 done, 200 images, 0 errors, 13s
+    shard 2/6 done, 400 images, 0 errors, 30s
+    shard 3/6 done, 500 images, 0 errors, 41s
+    shard 4/6 done, 600 images, 0 errors, 53s
+    shard 5/6 done, 700 images, 0 errors, 63s
+    shard 6/6 done, 812 images, 0 errors, 77s
+[ZeHHH/img2gps] wrote 812 rows (0 errors) in 78s
+[darrentweng/penn-image2gps] 4 shards, 1736 MB, partial=False
+    shard 1/4 done, 75 images, 0 errors, 5s
+    shard 2/4 done, 375 images, 0 errors, 23s
+    shard 3/4 done, 675 images, 0 errors, 37s
+    shard 4/4 done, 751 images, 0 errors, 41s
+[darrentweng/penn-image2gps] wrote 751 rows (0 errors) in 41s
+[Wu52F/Image2GPS_dataset] 6 shards, 2093 MB, partial=False
+    shard 1/6 done, 30 images, 0 errors, 3s
+    shard 2/6 done, 162 images, 0 errors, 14s
+    shard 3/6 done, 293 images, 0 errors, 24s
+    shard 4/6 done, 424 images, 0 errors, 34s
+    shard 5/6 done, 555 images, 0 errors, 44s
+    shard 6/6 done, 584 images, 0 errors, 47s
+[Wu52F/Image2GPS_dataset] wrote 584 rows (0 errors) in 47s
+[LarryD123/Image2GPS] 13 shards, 6078 MB, partial=False
+    shard 1/13 done, 70 images, 0 errors, 15s
+    shard 2/13 done, 140 images, 0 errors, 29s
+    shard 3/13 done, 210 images, 0 errors, 42s
+    shard 4/13 done, 280 images, 0 errors, 55s
+    shard 5/13 done, 350 images, 0 errors, 66s
+    shard 6/13 done, 420 images, 0 errors, 80s
+    shard 7/13 done, 490 images, 0 errors, 92s
+    shard 8/13 done, 560 images, 0 errors, 101s
+    shard 9/13 done, 630 images, 0 errors, 110s
+    shard 10/13 done, 700 images, 0 errors, 118s
+    shard 11/13 done, 770 images, 0 errors, 128s
+    shard 12/13 done, 840 images, 0 errors, 138s
+    shard 13/13 done, 910 images, 0 errors, 147s
+[LarryD123/Image2GPS] wrote 910 rows (0 errors) in 147s
+[Oelnesr1/Image2GPS-25] 8 shards, 5383 MB, partial=True
+    shard 1/8 done, 100 images, 0 errors, 14s
+    shard 2/8 done, 300 images, 0 errors, 36s
+    shard 3/8 done, 400 images, 0 errors, 47s
+    shard 4/8 done, 500 images, 0 errors, 57s
+    shard 5/8 done, 600 images, 0 errors, 69s
+    shard 6/8 done, 700 images, 0 errors, 80s
+    shard 7/8 done, 900 images, 0 errors, 99s
+    shard 8/8 done, 1000 images, 0 errors, 111s
+[Oelnesr1/Image2GPS-25] wrote 1000 rows (0 errors) in 111s
+[aidankuo/img2GPSTrainingData] 1 shards, 0 MB, partial=False
+    shard 1/1 done, 0 images, 1707 errors, 0s
+[aidankuo/img2GPSTrainingData] wrote 0 rows (1707 errors) in 0s
+[AyanBhatia/img2gps5190group21] 9 shards, 3910 MB, partial=True
+    shard 1/9 done, 100 images, 0 errors, 12s
+    shard 2/9 done, 200 images, 0 errors, 21s
+    shard 3/9 done, 300 images, 0 errors, 31s
+    shard 4/9 done, 400 images, 0 errors, 41s
+    shard 5/9 done, 500 images, 0 errors, 51s
+    shard 6/9 done, 600 images, 0 errors, 61s
+    shard 7/9 done, 700 images, 0 errors, 71s
+    shard 8/9 done, 800 images, 0 errors, 81s
+    shard 9/9 done, 900 images, 0 errors, 92s
+[AyanBhatia/img2gps5190group21] wrote 900 rows (0 errors) in 92s
+[Sophieshi/Image2GPS_G13_v2] 27 shards, 13050 MB, partial=False
+    shard 1/27 done, 32 images, 0 errors, 11s
+    shard 2/27 done, 63 images, 0 errors, 21s
+    shard 3/27 done, 94 images, 0 errors, 34s
+    shard 4/27 done, 125 images, 0 errors, 46s
+    shard 5/27 done, 156 images, 0 errors, 52s
+    shard 6/27 done, 187 images, 0 errors, 58s
+    shard 7/27 done, 223 images, 0 errors, 68s
+    shard 8/27 done, 259 images, 0 errors, 79s
+    shard 9/27 done, 295 images, 0 errors, 90s
+    shard 10/27 done, 331 images, 0 errors, 100s
+    shard 11/27 done, 367 images, 0 errors, 113s
+    shard 12/27 done, 403 images, 0 errors, 125s
+    shard 13/27 done, 439 images, 0 errors, 135s
+    shard 14/27 done, 475 images, 0 errors, 146s
+    shard 15/27 done, 511 images, 0 errors, 156s
+    shard 16/27 done, 547 images, 0 errors, 167s
+    shard 17/27 done, 583 images, 0 errors, 179s
+    shard 18/27 done, 619 images, 0 errors, 189s
+    shard 19/27 done, 655 images, 0 errors, 201s
+    shard 20/27 done, 691 images, 0 errors, 212s
+    shard 21/27 done, 727 images, 0 errors, 223s
+    shard 22/27 done, 762 images, 0 errors, 232s
+    shard 23/27 done, 797 images, 0 errors, 242s
+    shard 24/27 done, 832 images, 0 errors, 252s
+    shard 25/27 done, 867 images, 0 errors, 263s
+    shard 26/27 done, 902 images, 0 errors, 273s
+    shard 27/27 done, 937 images, 0 errors, 283s
+[Sophieshi/Image2GPS_G13_v2] wrote 937 rows (0 errors) in 283s
+[vvarma1/IMG2GPS] 1 shards, 0 MB, partial=False
+    default_train_0000.parquet: columns ['file_name', 'Latitude', 'Longitude'] -> no image/lat/lon, skipped
+[vvarma1/IMG2GPS] wrote 0 rows (0 errors) in 0s

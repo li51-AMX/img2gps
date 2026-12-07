@@ -1,0 +1,29 @@
+repaired photos: 38; with a same-scene new photo: 33; its GPS is closer to the repaired label for 33 of them (median distance 3 m vs 75 m to the recorded label)
+queries: 269 new photos (zone A 131, B 94), 1830 3 Dec frames (zone A 129, B 176), 10 staff photos
+
+mean error in metres (new photos: independent queries for the older galleries; leave one capture point out, same-day neighbours allowed, for the enlarged ones)
+                               gallery                  setting  3 Dec frames  > 25 m %  frames zone A  frames zone B  video_test  staff  new photos  new > 25 m %  new zone A  new zone B
+      older photos, labels as recorded             MegaLoc, k=1          15.8      14.3           42.0           24.7        12.9   20.3        43.3          45.4        52.8        30.7
+      older photos, labels as recorded ensemble, k=5 (deployed)          14.4      12.6           41.8           21.1        11.5   19.0        47.4          56.5        56.6        35.9
+         older photos, repaired labels             MegaLoc, k=1          12.3       8.4           15.5            9.9        12.9   20.3        25.2          22.3        32.9        12.8
+         older photos, repaired labels ensemble, k=5 (deployed)          11.3       7.3           15.4            9.2        11.5   18.9        30.7          33.5        37.0        20.2
+older + new photos, labels as recorded             MegaLoc, k=1          14.7      12.1           29.9           18.9        14.2   20.3        12.4           7.4        16.1        10.0
+older + new photos, labels as recorded ensemble, k=5 (deployed)          13.2      10.8           29.2           16.7        12.1   18.7        11.9          10.4        15.9         9.5
+   older + new photos, repaired labels             MegaLoc, k=1          12.5       8.5           15.2            9.5        14.2   20.3         6.9           0.4         7.6         6.2
+   older + new photos, repaired labels ensemble, k=5 (deployed)          11.3       7.0           13.9            8.8        12.0   18.8         6.0           0.4         6.9         5.2
+
+settings: new photos vs older repaired gallery | 3 Dec frames vs enlarged repaired gallery (mean m)
+ megaloc_weight  k  tau  new_photos  frames  frames_video_test  rank_sum
+           0.75  5 0.01       27.78   11.37              12.79      24.0
+           0.75 10 0.01       27.68   11.40              12.73      26.0
+           0.75  5 0.00       27.67   11.42              13.19      27.0
+           0.75 10 0.00       27.54   11.42              13.17      27.0
+           0.75  3 0.01       28.25   11.39              12.83      29.0
+           0.50  5 0.01       30.06   11.17              12.19      30.0
+           1.00  3 0.01       25.57   11.99              13.54      31.0
+           1.00  3 0.02       26.14   11.89              13.04      31.0
+           0.50  3 0.01       30.19   11.15              12.19      31.0
+           0.75  3 0.02       28.64   11.39              12.45      32.0
+           0.75  5 0.02       28.35   11.42              12.43      33.0
+           1.00  5 0.01       25.87   12.00              13.47      33.0
+deployed setting: 0.5 5 0.02 30.73 11.25 12.03 41.0

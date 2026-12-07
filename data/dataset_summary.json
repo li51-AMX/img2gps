@@ -1,0 +1,100 @@
+{
+  "raw_images": 1485,
+  "kept_images": 1482,
+  "dropped": {
+    "gps_error": 3
+  },
+  "capture_points": 169,
+  "images_per_capture_point": 8.76923076923077,
+  "per_split": {
+    "external": 10,
+    "test": 224,
+    "train": 1031,
+    "val": 217
+  },
+  "capture_points_per_split": {
+    "train": 115,
+    "val": 25,
+    "test": 26,
+    "external": 3
+  },
+  "per_source": {
+    "1": 430,
+    "Clara project": 508,
+    "internal paths": 534,
+    "starter": 10
+  },
+  "per_source_split": {
+    "1/test": 67,
+    "1/train": 299,
+    "1/val": 64,
+    "Clara project/test": 73,
+    "Clara project/train": 360,
+    "Clara project/val": 75,
+    "internal paths/test": 84,
+    "internal paths/train": 372,
+    "internal paths/val": 78,
+    "starter/external": 10
+  },
+  "gps_error_m": {
+    "count": 1482.0,
+    "mean": 11.53,
+    "std": 5.48,
+    "min": 2.0,
+    "25%": 6.63,
+    "50%": 14.14,
+    "75%": 14.25,
+    "max": 45.62
+  },
+  "lat_range": [
+    39.95041388888889,
+    39.95274444444445
+  ],
+  "lon_range": [
+    -75.19261944444445,
+    -75.19010833333334
+  ],
+  "extent_m": {
+    "east_west": 214.0484618477256,
+    "north_south": 259.14595404150737
+  },
+  "mean_latlon": [
+    39.95165205053232,
+    -75.19140795096716
+  ],
+  "std_latlon": [
+    0.0006518604450966719,
+    0.0007050411702590015
+  ],
+  "date_range": [
+    "2024-09-23 15:56:44",
+    "2026-11-17 16:02:41"
+  ],
+  "capture_dates": {
+    "2024-09-23": 10,
+    "2026-11-16": 264,
+    "2026-11-17": 1208
+  },
+  "devices": {
+    "iPhone 13": 10,
+    "iPhone 16 Plus": 293,
+    "iPhone 16 Pro Max": 215,
+    "iPhone 17": 430,
+    "iPhone 17 Pro": 534
+  },
+  "settings": {
+    "data": "data",
+    "max_gps_error": 50.0,
+    "gap_s": 6.0,
+    "gap_m": Infinity,
+    "val": 0.15,
+    "test": 0.15,
+    "seed": 5190
+  },
+  "region_bbox": {
+    "lat_min": 39.9494,
+    "lat_max": 39.9541,
+    "lon_min": -75.1945,
+    "lon_max": -75.1883
+  }
+}

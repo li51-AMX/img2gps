@@ -1,0 +1,9 @@
+{
+  "name": "G6_megaloc_all_supp",
+  "csv": "all_supp.csv",
+  "arch": "megaloc",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1751,
+  "dim": 8448
+}

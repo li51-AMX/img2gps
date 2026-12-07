@@ -1,0 +1,366 @@
+=== refs ===
+[R0_constant_mean]        val: n= 217  mean   86.63 m  median   80.21 m  p90  141.61 m  <=25m 0%
+[R0_constant_mean]       test: n= 224  mean   85.53 m  median   79.67 m  p90  141.91 m  <=25m 6%
+[R0_constant_mean]   external: n=  10  mean   80.90 m  median   83.29 m  p90   87.50 m  <=25m 0%
+[R1_course_baseline_weights]        val: n= 217  mean  109.81 m  median  102.19 m  p90  206.23 m  <=25m 8%  | preprocess 1.1s, inference 0.7s (3.4 ms/img)
+[R1_course_baseline_weights]       test: n= 224  mean   99.31 m  median   91.73 m  p90  193.84 m  <=25m 7%  | preprocess 1.3s, inference 0.5s (2.3 ms/img)
+[R1_course_baseline_weights]   external: n=  10  mean   49.43 m  median   38.52 m  p90   71.57 m  <=25m 20%  | preprocess 0.1s, inference 0.0s (4.2 ms/img)
+=== ladder ===
+[A1_baseline_recipe_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 1.0195  (10s)  val mean 95.6 m  median 86.8 m  p90 182.3 m
+  ep  2/2 loss 0.4127  (8s)  val mean 55.2 m  median 50.2 m  p90 94.8 m
+[A1_baseline_recipe_s0] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A1_baseline_recipe_s0
+[A2_upright_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 1.0276  (10s)  val mean 113.1 m  median 102.2 m  p90 190.2 m
+  ep  2/2 loss 0.4264  (8s)  val mean 50.7 m  median 44.9 m  p90 94.2 m
+[A2_upright_s0] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A2_upright_s0
+[A3_recipe_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.7990  (11s)  val mean 68.0 m  median 61.1 m  p90 119.7 m
+  ep  2/15 loss 0.4219  (9s)  val mean 55.7 m  median 52.1 m  p90 95.6 m
+  ep  3/15 loss 0.3595  (9s)  val mean 58.2 m  median 51.5 m  p90 105.8 m
+  ep  4/15 loss 0.2980  (8s)  val mean 46.2 m  median 39.6 m  p90 84.5 m
+  ep  5/15 loss 0.2482  (8s)  val mean 51.0 m  median 47.2 m  p90 89.3 m
+  ep  6/15 loss 0.2095  (9s)  val mean 43.8 m  median 39.0 m  p90 79.6 m
+  ep  7/15 loss 0.1196  (8s)  val mean 58.4 m  median 52.2 m  p90 108.5 m
+  ep  8/15 loss 0.1474  (9s)  val mean 47.3 m  median 43.1 m  p90 80.5 m
+  ep  9/15 loss 0.1448  (9s)  val mean 39.3 m  median 34.3 m  p90 73.6 m
+  ep 10/15 loss 0.0964  (9s)  val mean 48.9 m  median 45.4 m  p90 82.0 m
+  ep 11/15 loss 0.0802  (9s)  val mean 42.9 m  median 37.0 m  p90 80.3 m
+  ep 12/15 loss 0.0920  (8s)  val mean 42.7 m  median 36.8 m  p90 81.0 m
+  ep 13/15 loss 0.0484  (9s)  val mean 38.2 m  median 33.5 m  p90 73.4 m
+  ep 14/15 loss 0.0523  (8s)  val mean 37.7 m  median 33.8 m  p90 72.8 m
+  ep 15/15 loss 0.0452  (8s)  val mean 37.5 m  median 33.7 m  p90 72.2 m
+[A3_recipe_s0] done in 2.4 min -> /Users/l/CIS5190/REAL_project/experiments/A3_recipe_s0
+[A4_metric_dist_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8518  (10s)  val mean 108.2 m  median 94.1 m  p90 204.6 m
+  ep  2/15 loss 0.7051  (8s)  val mean 70.9 m  median 63.4 m  p90 114.5 m
+  ep  3/15 loss 0.5681  (8s)  val mean 51.7 m  median 43.8 m  p90 96.2 m
+  ep  4/15 loss 0.5382  (8s)  val mean 58.7 m  median 46.6 m  p90 111.9 m
+  ep  5/15 loss 0.4145  (9s)  val mean 59.7 m  median 47.1 m  p90 122.1 m
+  ep  6/15 loss 0.4517  (9s)  val mean 51.7 m  median 41.4 m  p90 103.1 m
+  ep  7/15 loss 0.3301  (9s)  val mean 52.3 m  median 40.8 m  p90 107.5 m
+  ep  8/15 loss 0.3090  (9s)  val mean 39.9 m  median 33.5 m  p90 79.8 m
+  ep  9/15 loss 0.3346  (9s)  val mean 39.3 m  median 33.6 m  p90 76.2 m
+  ep 10/15 loss 0.2905  (9s)  val mean 40.7 m  median 34.0 m  p90 79.9 m
+  ep 11/15 loss 0.2628  (9s)  val mean 44.6 m  median 33.7 m  p90 88.9 m
+  ep 12/15 loss 0.2366  (9s)  val mean 35.8 m  median 29.9 m  p90 72.3 m
+  ep 13/15 loss 0.1863  (9s)  val mean 35.5 m  median 29.8 m  p90 70.6 m
+  ep 14/15 loss 0.1983  (9s)  val mean 35.3 m  median 29.5 m  p90 72.1 m
+  ep 15/15 loss 0.1812  (9s)  val mean 35.1 m  median 29.3 m  p90 70.0 m
+[A4_metric_dist_s0] done in 2.5 min -> /Users/l/CIS5190/REAL_project/experiments/A4_metric_dist_s0
+[A5_aug_light_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8613  (10s)  val mean 71.0 m  median 61.4 m  p90 130.2 m
+  ep  2/15 loss 0.6649  (8s)  val mean 75.3 m  median 62.4 m  p90 138.5 m
+  ep  3/15 loss 0.5882  (8s)  val mean 54.5 m  median 47.6 m  p90 97.5 m
+  ep  4/15 loss 0.5821  (8s)  val mean 69.7 m  median 54.5 m  p90 153.5 m
+  ep  5/15 loss 0.4672  (9s)  val mean 50.8 m  median 41.4 m  p90 99.4 m
+  ep  6/15 loss 0.4216  (9s)  val mean 45.9 m  median 43.1 m  p90 80.6 m
+  ep  7/15 loss 0.3780  (9s)  val mean 41.9 m  median 37.1 m  p90 75.1 m
+  ep  8/15 loss 0.3751  (9s)  val mean 40.0 m  median 33.7 m  p90 75.2 m
+  ep  9/15 loss 0.4076  (9s)  val mean 40.5 m  median 36.3 m  p90 71.7 m
+  ep 10/15 loss 0.3302  (9s)  val mean 43.3 m  median 39.4 m  p90 79.5 m
+  ep 11/15 loss 0.3170  (9s)  val mean 36.4 m  median 31.1 m  p90 67.1 m
+  ep 12/15 loss 0.2887  (9s)  val mean 38.7 m  median 29.9 m  p90 74.7 m
+  ep 13/15 loss 0.2295  (10s)  val mean 33.9 m  median 28.3 m  p90 67.2 m
+  ep 14/15 loss 0.2392  (10s)  val mean 34.1 m  median 26.8 m  p90 66.0 m
+  ep 15/15 loss 0.2206  (10s)  val mean 34.4 m  median 28.9 m  p90 67.0 m
+[A5_aug_light_s0] done in 2.5 min -> /Users/l/CIS5190/REAL_project/experiments/A5_aug_light_s0
+[A6_aug_strong_s0] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.9097  (11s)  val mean 126.7 m  median 118.4 m  p90 220.1 m
+  ep  2/15 loss 0.7728  (9s)  val mean 87.4 m  median 78.0 m  p90 152.5 m
+  ep  3/15 loss 0.6709  (9s)  val mean 58.3 m  median 49.5 m  p90 108.5 m
+  ep  4/15 loss 0.5800  (9s)  val mean 106.4 m  median 62.4 m  p90 290.0 m
+  ep  5/15 loss 0.5504  (9s)  val mean 51.3 m  median 48.6 m  p90 90.1 m
+  ep  6/15 loss 0.5112  (11s)  val mean 49.6 m  median 43.4 m  p90 86.8 m
+  ep  7/15 loss 0.4188  (10s)  val mean 44.2 m  median 35.0 m  p90 81.9 m
+  ep  8/15 loss 0.3897  (10s)  val mean 43.8 m  median 34.4 m  p90 91.1 m
+  ep  9/15 loss 0.4102  (12s)  val mean 37.2 m  median 32.6 m  p90 68.9 m
+  ep 10/15 loss 0.3597  (14s)  val mean 40.9 m  median 36.6 m  p90 72.5 m
+  ep 11/15 loss 0.3240  (12s)  val mean 42.1 m  median 38.2 m  p90 76.6 m
+  ep 12/15 loss 0.3196  (12s)  val mean 34.9 m  median 30.2 m  p90 63.7 m
+  ep 13/15 loss 0.2773  (11s)  val mean 34.8 m  median 27.9 m  p90 62.3 m
+  ep 14/15 loss 0.2803  (11s)  val mean 34.3 m  median 27.1 m  p90 62.7 m
+  ep 15/15 loss 0.2687  (11s)  val mean 33.2 m  median 27.1 m  p90 56.8 m
+[A6_aug_strong_s0] done in 2.9 min -> /Users/l/CIS5190/REAL_project/experiments/A6_aug_strong_s0
+[A1_baseline_recipe_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 1.0531  (10s)  val mean 125.2 m  median 122.8 m  p90 205.4 m
+  ep  2/2 loss 0.3663  (8s)  val mean 50.9 m  median 46.7 m  p90 91.3 m
+[A1_baseline_recipe_s1] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A1_baseline_recipe_s1
+[A2_upright_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 1.0834  (10s)  val mean 72.0 m  median 65.1 m  p90 131.6 m
+  ep  2/2 loss 0.3487  (8s)  val mean 56.2 m  median 50.1 m  p90 99.6 m
+[A2_upright_s1] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A2_upright_s1
+[A3_recipe_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8205  (10s)  val mean 120.5 m  median 115.4 m  p90 186.5 m
+  ep  2/15 loss 0.3865  (8s)  val mean 53.5 m  median 51.3 m  p90 90.2 m
+  ep  3/15 loss 0.3378  (8s)  val mean 64.0 m  median 59.7 m  p90 115.2 m
+  ep  4/15 loss 0.3026  (8s)  val mean 50.3 m  median 47.7 m  p90 89.4 m
+  ep  5/15 loss 0.1746  (8s)  val mean 47.6 m  median 44.7 m  p90 80.2 m
+  ep  6/15 loss 0.1897  (8s)  val mean 51.2 m  median 48.6 m  p90 81.7 m
+  ep  7/15 loss 0.1785  (8s)  val mean 62.6 m  median 57.6 m  p90 101.0 m
+  ep  8/15 loss 0.1589  (8s)  val mean 38.6 m  median 33.1 m  p90 72.2 m
+  ep  9/15 loss 0.1198  (9s)  val mean 45.4 m  median 41.4 m  p90 74.2 m
+  ep 10/15 loss 0.1070  (9s)  val mean 42.5 m  median 37.5 m  p90 80.0 m
+  ep 11/15 loss 0.0698  (9s)  val mean 42.4 m  median 37.8 m  p90 72.2 m
+  ep 12/15 loss 0.0811  (9s)  val mean 37.3 m  median 31.8 m  p90 70.6 m
+  ep 13/15 loss 0.0499  (10s)  val mean 37.6 m  median 31.9 m  p90 69.5 m
+  ep 14/15 loss 0.0463  (10s)  val mean 37.1 m  median 31.1 m  p90 70.2 m
+  ep 15/15 loss 0.0503  (10s)  val mean 37.1 m  median 31.4 m  p90 71.2 m
+[A3_recipe_s1] done in 2.5 min -> /Users/l/CIS5190/REAL_project/experiments/A3_recipe_s1
+[A4_metric_dist_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.9125  (11s)  val mean 153.8 m  median 143.3 m  p90 255.8 m
+  ep  2/15 loss 0.7296  (9s)  val mean 78.6 m  median 57.4 m  p90 167.8 m
+  ep  3/15 loss 0.5895  (9s)  val mean 71.6 m  median 63.7 m  p90 137.2 m
+  ep  4/15 loss 0.6009  (9s)  val mean 70.4 m  median 56.5 m  p90 133.0 m
+  ep  5/15 loss 0.4511  (9s)  val mean 43.3 m  median 35.6 m  p90 83.4 m
+  ep  6/15 loss 0.3836  (9s)  val mean 49.8 m  median 39.9 m  p90 96.6 m
+  ep  7/15 loss 0.3965  (9s)  val mean 47.0 m  median 40.3 m  p90 87.7 m
+  ep  8/15 loss 0.3230  (9s)  val mean 50.3 m  median 40.6 m  p90 97.8 m
+  ep  9/15 loss 0.3147  (9s)  val mean 42.4 m  median 36.6 m  p90 79.6 m
+  ep 10/15 loss 0.2867  (9s)  val mean 42.5 m  median 37.4 m  p90 79.3 m
+  ep 11/15 loss 0.2356  (10s)  val mean 39.6 m  median 35.3 m  p90 74.9 m
+  ep 12/15 loss 0.2509  (10s)  val mean 39.2 m  median 32.5 m  p90 76.7 m
+  ep 13/15 loss 0.2044  (10s)  val mean 37.9 m  median 31.4 m  p90 74.8 m
+  ep 14/15 loss 0.1935  (11s)  val mean 37.1 m  median 30.8 m  p90 70.9 m
+  ep 15/15 loss 0.1919  (12s)  val mean 36.7 m  median 30.4 m  p90 71.3 m
+[A4_metric_dist_s1] done in 2.7 min -> /Users/l/CIS5190/REAL_project/experiments/A4_metric_dist_s1
+[A5_aug_light_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.9264  (10s)  val mean 175.0 m  median 160.4 m  p90 291.8 m
+  ep  2/15 loss 0.7267  (8s)  val mean 73.4 m  median 66.6 m  p90 130.4 m
+  ep  3/15 loss 0.6640  (8s)  val mean 86.6 m  median 79.5 m  p90 148.3 m
+  ep  4/15 loss 0.6282  (8s)  val mean 51.9 m  median 47.8 m  p90 97.5 m
+  ep  5/15 loss 0.5214  (9s)  val mean 48.7 m  median 42.1 m  p90 88.0 m
+  ep  6/15 loss 0.4129  (9s)  val mean 55.1 m  median 50.8 m  p90 99.3 m
+  ep  7/15 loss 0.4172  (9s)  val mean 45.4 m  median 37.4 m  p90 84.0 m
+  ep  8/15 loss 0.3915  (10s)  val mean 38.4 m  median 34.1 m  p90 70.9 m
+  ep  9/15 loss 0.3671  (10s)  val mean 36.4 m  median 31.5 m  p90 66.4 m
+  ep 10/15 loss 0.3312  (10s)  val mean 36.5 m  median 32.0 m  p90 72.5 m
+  ep 11/15 loss 0.2918  (11s)  val mean 34.9 m  median 29.2 m  p90 65.7 m
+  ep 12/15 loss 0.2987  (11s)  val mean 42.0 m  median 36.9 m  p90 75.9 m
+  ep 13/15 loss 0.2680  (11s)  val mean 35.8 m  median 30.6 m  p90 72.1 m
+  ep 14/15 loss 0.2378  (12s)  val mean 33.5 m  median 27.7 m  p90 66.7 m
+  ep 15/15 loss 0.2374  (11s)  val mean 33.2 m  median 27.0 m  p90 64.5 m
+[A5_aug_light_s1] done in 2.7 min -> /Users/l/CIS5190/REAL_project/experiments/A5_aug_light_s1
+[A6_aug_strong_s1] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.9357  (10s)  val mean 90.6 m  median 83.8 m  p90 153.5 m
+  ep  2/15 loss 0.7378  (8s)  val mean 110.8 m  median 96.8 m  p90 189.1 m
+  ep  3/15 loss 0.7298  (8s)  val mean 58.8 m  median 50.7 m  p90 113.4 m
+  ep  4/15 loss 0.5671  (8s)  val mean 56.3 m  median 48.6 m  p90 99.8 m
+  ep  5/15 loss 0.5677  (9s)  val mean 58.2 m  median 49.9 m  p90 107.5 m
+  ep  6/15 loss 0.4948  (9s)  val mean 52.7 m  median 46.2 m  p90 99.9 m
+  ep  7/15 loss 0.5113  (9s)  val mean 67.6 m  median 53.0 m  p90 130.0 m
+  ep  8/15 loss 0.4363  (9s)  val mean 46.8 m  median 41.2 m  p90 81.3 m
+  ep  9/15 loss 0.3946  (10s)  val mean 41.7 m  median 35.1 m  p90 76.6 m
+  ep 10/15 loss 0.3641  (11s)  val mean 38.7 m  median 33.6 m  p90 72.2 m
+  ep 11/15 loss 0.3208  (11s)  val mean 37.2 m  median 32.2 m  p90 69.1 m
+  ep 12/15 loss 0.3239  (12s)  val mean 37.0 m  median 30.2 m  p90 67.9 m
+  ep 13/15 loss 0.2908  (12s)  val mean 35.7 m  median 29.9 m  p90 69.7 m
+  ep 14/15 loss 0.2755  (12s)  val mean 35.1 m  median 28.4 m  p90 67.5 m
+  ep 15/15 loss 0.2690  (12s)  val mean 35.0 m  median 28.4 m  p90 68.5 m
+[A6_aug_strong_s1] done in 2.7 min -> /Users/l/CIS5190/REAL_project/experiments/A6_aug_strong_s1
+[A1_baseline_recipe_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 0.9257  (10s)  val mean 144.5 m  median 136.3 m  p90 246.9 m
+  ep  2/2 loss 0.3502  (8s)  val mean 60.3 m  median 56.7 m  p90 116.3 m
+[A1_baseline_recipe_s2] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A1_baseline_recipe_s2
+[A2_upright_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/2 loss 0.9665  (10s)  val mean 100.1 m  median 86.7 m  p90 182.0 m
+  ep  2/2 loss 0.3461  (8s)  val mean 50.5 m  median 47.3 m  p90 88.4 m
+[A2_upright_s2] done in 0.4 min -> /Users/l/CIS5190/REAL_project/experiments/A2_upright_s2
+[A3_recipe_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.7533  (10s)  val mean 63.8 m  median 59.5 m  p90 111.5 m
+  ep  2/15 loss 0.3821  (8s)  val mean 53.9 m  median 50.0 m  p90 92.1 m
+  ep  3/15 loss 0.3222  (8s)  val mean 47.8 m  median 42.3 m  p90 88.5 m
+  ep  4/15 loss 0.2435  (8s)  val mean 52.8 m  median 48.3 m  p90 88.1 m
+  ep  5/15 loss 0.1734  (8s)  val mean 48.8 m  median 43.7 m  p90 87.9 m
+  ep  6/15 loss 0.1997  (9s)  val mean 45.7 m  median 42.3 m  p90 78.1 m
+  ep  7/15 loss 0.1610  (9s)  val mean 44.4 m  median 40.6 m  p90 80.6 m
+  ep  8/15 loss 0.1896  (10s)  val mean 60.6 m  median 53.2 m  p90 109.9 m
+  ep  9/15 loss 0.1396  (9s)  val mean 42.3 m  median 37.2 m  p90 76.6 m
+  ep 10/15 loss 0.1045  (10s)  val mean 46.5 m  median 42.0 m  p90 75.2 m
+  ep 11/15 loss 0.1148  (10s)  val mean 36.2 m  median 30.3 m  p90 67.1 m
+  ep 12/15 loss 0.0709  (11s)  val mean 37.6 m  median 31.3 m  p90 70.2 m
+  ep 13/15 loss 0.0507  (12s)  val mean 35.8 m  median 30.3 m  p90 67.6 m
+  ep 14/15 loss 0.0595  (13s)  val mean 36.1 m  median 30.4 m  p90 68.6 m
+  ep 15/15 loss 0.0426  (11s)  val mean 35.9 m  median 30.4 m  p90 66.2 m
+[A3_recipe_s2] done in 2.7 min -> /Users/l/CIS5190/REAL_project/experiments/A3_recipe_s2
+[A4_metric_dist_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8116  (11s)  val mean 102.8 m  median 101.2 m  p90 159.1 m
+  ep  2/15 loss 0.6734  (8s)  val mean 70.5 m  median 63.0 m  p90 122.0 m
+  ep  3/15 loss 0.5709  (8s)  val mean 52.2 m  median 45.2 m  p90 94.8 m
+  ep  4/15 loss 0.4905  (9s)  val mean 74.0 m  median 72.3 m  p90 112.4 m
+  ep  5/15 loss 0.5111  (9s)  val mean 54.9 m  median 51.9 m  p90 88.4 m
+  ep  6/15 loss 0.3798  (9s)  val mean 51.6 m  median 42.6 m  p90 95.9 m
+  ep  7/15 loss 0.4125  (9s)  val mean 45.0 m  median 41.7 m  p90 82.2 m
+  ep  8/15 loss 0.4277  (9s)  val mean 66.3 m  median 60.5 m  p90 110.2 m
+  ep  9/15 loss 0.4156  (9s)  val mean 43.4 m  median 37.6 m  p90 87.0 m
+  ep 10/15 loss 0.3073  (9s)  val mean 42.4 m  median 37.4 m  p90 76.4 m
+  ep 11/15 loss 0.2849  (9s)  val mean 39.0 m  median 33.6 m  p90 74.1 m
+  ep 12/15 loss 0.2573  (9s)  val mean 37.7 m  median 32.8 m  p90 73.9 m
+  ep 13/15 loss 0.2131  (9s)  val mean 37.1 m  median 31.2 m  p90 72.8 m
+  ep 14/15 loss 0.2251  (9s)  val mean 37.2 m  median 31.4 m  p90 70.5 m
+  ep 15/15 loss 0.1934  (9s)  val mean 37.0 m  median 31.2 m  p90 70.3 m
+[A4_metric_dist_s2] done in 2.5 min -> /Users/l/CIS5190/REAL_project/experiments/A4_metric_dist_s2
+[A5_aug_light_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8195  (11s)  val mean 86.1 m  median 78.5 m  p90 152.5 m
+  ep  2/15 loss 0.6651  (8s)  val mean 62.5 m  median 54.3 m  p90 119.6 m
+  ep  3/15 loss 0.5713  (8s)  val mean 54.8 m  median 49.6 m  p90 93.4 m
+  ep  4/15 loss 0.5182  (9s)  val mean 82.5 m  median 79.7 m  p90 138.0 m
+  ep  5/15 loss 0.4897  (9s)  val mean 57.6 m  median 51.1 m  p90 100.2 m
+  ep  6/15 loss 0.4487  (9s)  val mean 50.8 m  median 47.0 m  p90 92.7 m
+  ep  7/15 loss 0.3860  (9s)  val mean 41.1 m  median 35.5 m  p90 76.2 m
+  ep  8/15 loss 0.3696  (9s)  val mean 45.8 m  median 39.6 m  p90 82.2 m
+  ep  9/15 loss 0.3412  (10s)  val mean 39.6 m  median 34.8 m  p90 75.5 m
+  ep 10/15 loss 0.2944  (11s)  val mean 38.2 m  median 32.9 m  p90 71.6 m
+  ep 11/15 loss 0.2856  (12s)  val mean 43.3 m  median 39.7 m  p90 80.7 m
+  ep 12/15 loss 0.2830  (12s)  val mean 35.0 m  median 30.1 m  p90 67.3 m
+  ep 13/15 loss 0.2416  (12s)  val mean 33.9 m  median 27.5 m  p90 65.2 m
+  ep 14/15 loss 0.2524  (15s)  val mean 34.3 m  median 29.3 m  p90 66.3 m
+  ep 15/15 loss 0.2235  (13s)  val mean 34.0 m  median 28.6 m  p90 64.2 m
+[A5_aug_light_s2] done in 2.8 min -> /Users/l/CIS5190/REAL_project/experiments/A5_aug_light_s2
+[A6_aug_strong_s2] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.8878  (10s)  val mean 106.6 m  median 103.3 m  p90 164.1 m
+  ep  2/15 loss 0.7177  (8s)  val mean 74.8 m  median 68.6 m  p90 132.7 m
+  ep  3/15 loss 0.6290  (8s)  val mean 94.2 m  median 87.1 m  p90 159.6 m
+  ep  4/15 loss 0.6416  (9s)  val mean 57.2 m  median 51.7 m  p90 105.6 m
+  ep  5/15 loss 0.5330  (9s)  val mean 63.5 m  median 56.8 m  p90 114.9 m
+  ep  6/15 loss 0.5189  (9s)  val mean 62.5 m  median 52.3 m  p90 115.7 m
+  ep  7/15 loss 0.4488  (9s)  val mean 46.7 m  median 42.4 m  p90 77.4 m
+  ep  8/15 loss 0.4690  (9s)  val mean 48.2 m  median 41.0 m  p90 91.1 m
+  ep  9/15 loss 0.4263  (11s)  val mean 41.2 m  median 36.4 m  p90 77.6 m
+  ep 10/15 loss 0.3743  (11s)  val mean 41.2 m  median 37.3 m  p90 71.3 m
+  ep 11/15 loss 0.3746  (11s)  val mean 40.6 m  median 33.6 m  p90 76.8 m
+  ep 12/15 loss 0.3305  (13s)  val mean 38.5 m  median 32.9 m  p90 74.0 m
+  ep 13/15 loss 0.2970  (16s)  val mean 36.2 m  median 32.1 m  p90 65.6 m
+  ep 14/15 loss 0.3009  (12s)  val mean 35.8 m  median 32.9 m  p90 66.0 m
+  ep 15/15 loss 0.2754  (12s)  val mean 35.8 m  median 32.4 m  p90 66.4 m
+[A6_aug_strong_s2] done in 2.9 min -> /Users/l/CIS5190/REAL_project/experiments/A6_aug_strong_s2
+=== leakage ===
+random split: train 1031, val 217; capture points present in both: 105 of 108 val capture points
+[L2_random_split] resnet18 (11.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/15 loss 0.9075  (11s)  val mean 97.2 m  median 90.9 m  p90 167.4 m
+  ep  2/15 loss 0.7387  (9s)  val mean 63.4 m  median 56.0 m  p90 112.4 m
+  ep  3/15 loss 0.6735  (9s)  val mean 62.3 m  median 55.5 m  p90 102.0 m
+  ep  4/15 loss 0.5803  (9s)  val mean 57.6 m  median 51.1 m  p90 109.6 m
+  ep  5/15 loss 0.5841  (9s)  val mean 56.9 m  median 52.1 m  p90 102.7 m
+  ep  6/15 loss 0.5231  (9s)  val mean 46.6 m  median 43.0 m  p90 82.7 m
+  ep  7/15 loss 0.4438  (11s)  val mean 42.1 m  median 35.3 m  p90 82.4 m
+  ep  8/15 loss 0.4613  (10s)  val mean 42.2 m  median 36.6 m  p90 79.0 m
+  ep  9/15 loss 0.4071  (10s)  val mean 41.6 m  median 35.3 m  p90 72.1 m
+  ep 10/15 loss 0.3686  (10s)  val mean 34.6 m  median 28.2 m  p90 64.8 m
+  ep 11/15 loss 0.3512  (10s)  val mean 36.2 m  median 31.9 m  p90 67.7 m
+  ep 12/15 loss 0.3400  (11s)  val mean 32.1 m  median 26.9 m  p90 61.9 m
+  ep 13/15 loss 0.3014  (10s)  val mean 32.1 m  median 25.0 m  p90 60.5 m
+  ep 14/15 loss 0.3101  (11s)  val mean 31.4 m  median 26.2 m  p90 56.0 m
+  ep 15/15 loss 0.2854  (11s)  val mean 30.5 m  median 24.8 m  p90 58.9 m
+[L2_random_split] done in 2.7 min -> /Users/l/CIS5190/REAL_project/experiments/L2_random_split
+=== backbone ===
+[C1_resnet50] resnet50 (23.5M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 0.7699  (30s)  val mean 69.5 m  median 58.1 m  p90 132.4 m
+  ep  2/20 loss 0.5014  (27s)  val mean 50.3 m  median 43.1 m  p90 95.5 m
+  ep  3/20 loss 0.4173  (30s)  val mean 44.5 m  median 37.8 m  p90 83.1 m
+  ep  4/20 loss 0.3805  (43s)  val mean 48.1 m  median 40.7 m  p90 94.6 m
+  ep  5/20 loss 0.3607  (45s)  val mean 40.9 m  median 30.4 m  p90 83.7 m
+  ep  6/20 loss 0.3164  (46s)  val mean 36.7 m  median 30.6 m  p90 71.5 m
+  ep  7/20 loss 0.2927  (45s)  val mean 34.6 m  median 29.2 m  p90 61.2 m
+  ep  8/20 loss 0.2796  (41s)  val mean 36.2 m  median 30.0 m  p90 67.7 m
+  ep  9/20 loss 0.2655  (41s)  val mean 32.5 m  median 27.9 m  p90 59.3 m
+  ep 10/20 loss 0.2470  (37s)  val mean 35.1 m  median 28.8 m  p90 67.5 m
+  ep 11/20 loss 0.2280  (37s)  val mean 35.5 m  median 30.3 m  p90 70.0 m
+  ep 12/20 loss 0.2178  (41s)  val mean 29.2 m  median 23.7 m  p90 59.0 m
+  ep 13/20 loss 0.2032  (40s)  val mean 27.9 m  median 22.3 m  p90 55.0 m
+  ep 14/20 loss 0.1934  (43s)  val mean 27.0 m  median 20.5 m  p90 57.3 m
+  ep 15/20 loss 0.1876  (53s)  val mean 27.0 m  median 21.8 m  p90 54.8 m
+  ep 16/20 loss 0.1664  (39s)  val mean 26.9 m  median 20.7 m  p90 54.1 m
+  ep 17/20 loss 0.1643  (36s)  val mean 26.6 m  median 20.6 m  p90 52.9 m
+  ep 18/20 loss 0.1553  (35s)  val mean 26.4 m  median 19.7 m  p90 54.0 m
+  ep 19/20 loss 0.1501  (36s)  val mean 26.0 m  median 19.8 m  p90 53.0 m
+  ep 20/20 loss 0.1510  (33s)  val mean 26.1 m  median 19.5 m  p90 53.1 m
+[C1_resnet50] done in 14.0 min -> /Users/l/CIS5190/REAL_project/experiments/C1_resnet50
+[C2_efficientnet_b0] efficientnet_b0 (4.0M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 0.7568  (22s)  val mean 61.7 m  median 56.5 m  p90 106.8 m
+  ep  2/20 loss 0.6519  (15s)  val mean 62.6 m  median 58.9 m  p90 111.0 m
+  ep  3/20 loss 0.6276  (15s)  val mean 65.0 m  median 59.3 m  p90 113.2 m
+  ep  4/20 loss 0.5584  (15s)  val mean 57.8 m  median 51.4 m  p90 96.5 m
+  ep  5/20 loss 0.5233  (16s)  val mean 55.2 m  median 48.3 m  p90 97.2 m
+  ep  6/20 loss 0.4413  (23s)  val mean 55.7 m  median 51.3 m  p90 99.3 m
+  ep  7/20 loss 0.4340  (24s)  val mean 46.0 m  median 39.0 m  p90 82.1 m
+  ep  8/20 loss 0.3966  (21s)  val mean 42.4 m  median 36.9 m  p90 77.9 m
+  ep  9/20 loss 0.3336  (22s)  val mean 40.6 m  median 31.2 m  p90 87.3 m
+  ep 10/20 loss 0.3267  (19s)  val mean 39.8 m  median 37.4 m  p90 63.1 m
+  ep 11/20 loss 0.2768  (19s)  val mean 36.5 m  median 30.2 m  p90 71.1 m
+  ep 12/20 loss 0.3079  (18s)  val mean 32.5 m  median 28.0 m  p90 56.0 m
+  ep 13/20 loss 0.2566  (21s)  val mean 29.5 m  median 24.8 m  p90 54.6 m
+  ep 14/20 loss 0.2516  (19s)  val mean 30.3 m  median 23.8 m  p90 61.3 m
+  ep 15/20 loss 0.2229  (18s)  val mean 25.3 m  median 18.8 m  p90 50.8 m
+  ep 16/20 loss 0.2113  (18s)  val mean 26.8 m  median 21.8 m  p90 52.3 m
+  ep 17/20 loss 0.2233  (19s)  val mean 25.2 m  median 19.3 m  p90 47.9 m
+  ep 18/20 loss 0.2052  (19s)  val mean 25.1 m  median 19.1 m  p90 49.3 m
+  ep 19/20 loss 0.1862  (18s)  val mean 24.7 m  median 18.5 m  p90 48.6 m
+  ep 20/20 loss 0.1915  (18s)  val mean 25.1 m  median 18.9 m  p90 49.4 m
+[C2_efficientnet_b0] done in 6.8 min -> /Users/l/CIS5190/REAL_project/experiments/C2_efficientnet_b0
+[C3_convnext_tiny] convnext_tiny (27.8M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 0.7517  (43s)  val mean 54.5 m  median 50.2 m  p90 90.2 m
+  ep  2/20 loss 0.5263  (43s)  val mean 52.5 m  median 47.1 m  p90 97.3 m
+  ep  3/20 loss 0.4472  (45s)  val mean 39.2 m  median 33.0 m  p90 68.8 m
+  ep  4/20 loss 0.3835  (47s)  val mean 36.2 m  median 29.6 m  p90 66.3 m
+  ep  5/20 loss 0.3197  (48s)  val mean 35.7 m  median 29.0 m  p90 71.4 m
+  ep  6/20 loss 0.3044  (48s)  val mean 34.5 m  median 29.9 m  p90 64.3 m
+  ep  7/20 loss 0.2694  (50s)  val mean 31.7 m  median 27.2 m  p90 57.1 m
+  ep  8/20 loss 0.2612  (59s)  val mean 29.6 m  median 22.1 m  p90 59.7 m
+  ep  9/20 loss 0.2200  (62s)  val mean 30.3 m  median 26.5 m  p90 55.3 m
+  ep 10/20 loss 0.2180  (54s)  val mean 28.0 m  median 22.0 m  p90 53.1 m
+  ep 11/20 loss 0.1945  (53s)  val mean 27.0 m  median 19.9 m  p90 52.3 m
+  ep 12/20 loss 0.1756  (54s)  val mean 25.7 m  median 18.2 m  p90 54.7 m
+  ep 13/20 loss 0.1509  (54s)  val mean 23.3 m  median 16.0 m  p90 52.4 m
+  ep 14/20 loss 0.1469  (54s)  val mean 22.8 m  median 15.8 m  p90 53.5 m
+  ep 15/20 loss 0.1322  (54s)  val mean 23.1 m  median 17.1 m  p90 46.8 m
+  ep 16/20 loss 0.1185  (53s)  val mean 23.6 m  median 16.6 m  p90 53.3 m
+  ep 17/20 loss 0.1152  (53s)  val mean 22.4 m  median 14.9 m  p90 51.2 m
+  ep 18/20 loss 0.1086  (52s)  val mean 21.9 m  median 14.4 m  p90 52.0 m
+  ep 19/20 loss 0.1059  (52s)  val mean 21.8 m  median 14.8 m  p90 51.6 m
+  ep 20/20 loss 0.1019  (53s)  val mean 21.7 m  median 14.8 m  p90 53.1 m
+[C3_convnext_tiny] done in 18.3 min -> /Users/l/CIS5190/REAL_project/experiments/C3_convnext_tiny
+[C4_efficientnet_v2_s] efficientnet_v2_s (20.2M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 0.7830  (33s)  val mean 63.7 m  median 58.2 m  p90 109.5 m
+  ep  2/20 loss 0.6421  (29s)  val mean 94.5 m  median 90.4 m  p90 166.9 m
+  ep  3/20 loss 0.6736  (30s)  val mean 79.9 m  median 68.2 m  p90 142.0 m
+  ep  4/20 loss 0.6022  (33s)  val mean 67.0 m  median 54.9 m  p90 136.2 m
+  ep  5/20 loss 0.5237  (33s)  val mean 61.8 m  median 43.9 m  p90 97.3 m
+  ep  6/20 loss 0.4718  (35s)  val mean 55.3 m  median 49.3 m  p90 99.7 m
+  ep  7/20 loss 0.4274  (35s)  val mean 38.9 m  median 32.9 m  p90 74.9 m
+  ep  8/20 loss 0.4001  (36s)  val mean 42.0 m  median 34.8 m  p90 82.6 m
+  ep  9/20 loss 0.3608  (37s)  val mean 39.5 m  median 29.7 m  p90 77.9 m
+  ep 10/20 loss 0.3423  (44s)  val mean 34.4 m  median 30.8 m  p90 60.3 m
+  ep 11/20 loss 0.3120  (44s)  val mean 33.3 m  median 26.3 m  p90 61.6 m
+  ep 12/20 loss 0.2831  (42s)  val mean 27.8 m  median 23.4 m  p90 52.8 m
+  ep 13/20 loss 0.2461  (39s)  val mean 28.5 m  median 23.5 m  p90 51.4 m
+  ep 14/20 loss 0.2375  (39s)  val mean 26.2 m  median 23.4 m  p90 47.0 m
+  ep 15/20 loss 0.2379  (38s)  val mean 22.9 m  median 17.7 m  p90 46.4 m
+  ep 16/20 loss 0.2161  (40s)  val mean 23.4 m  median 19.6 m  p90 46.0 m
+  ep 17/20 loss 0.1755  (38s)  val mean 21.4 m  median 16.8 m  p90 40.6 m
+  ep 18/20 loss 0.1896  (38s)  val mean 22.0 m  median 17.4 m  p90 44.1 m
+  ep 19/20 loss 0.1784  (38s)  val mean 21.2 m  median 16.4 m  p90 43.3 m
+  ep 20/20 loss 0.1903  (39s)  val mean 21.2 m  median 17.2 m  p90 42.6 m
+[C4_efficientnet_v2_s] done in 13.1 min -> /Users/l/CIS5190/REAL_project/experiments/C4_efficientnet_v2_s
+[C5_swin_t] swin_t (27.5M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 0.7927  (34s)  val mean 63.8 m  median 55.1 m  p90 112.4 m
+  ep  2/20 loss 0.5943  (32s)  val mean 46.1 m  median 40.1 m  p90 81.7 m
+  ep  3/20 loss 0.4953  (34s)  val mean 43.3 m  median 36.9 m  p90 83.0 m
+  ep  4/20 loss 0.4569  (40s)  val mean 40.0 m  median 34.3 m  p90 70.1 m
+  ep  5/20 loss 0.4150  (40s)  val mean 37.2 m  median 32.4 m  p90 69.3 m
+  ep  6/20 loss 0.3683  (44s)  val mean 35.0 m  median 29.6 m  p90 63.9 m
+  ep  7/20 loss 0.3579  (48s)  val mean 35.7 m  median 29.5 m  p90 68.0 m
+  ep  8/20 loss 0.3449  (45s)  val mean 33.7 m  median 28.1 m  p90 63.7 m
+  ep  9/20 loss 0.3002  (42s)  val mean 34.8 m  median 30.1 m  p90 65.0 m
+  ep 10/20 loss 0.2849  (42s)  val mean 30.0 m  median 23.4 m  p90 58.7 m
+  ep 11/20 loss 0.2597  (45s)  val mean 29.5 m  median 24.5 m  p90 58.4 m
+  ep 12/20 loss 0.2460  (41s)  val mean 26.9 m  median 20.9 m  p90 53.9 m
+  ep 13/20 loss 0.2302  (45s)  val mean 26.5 m  median 20.6 m  p90 54.3 m
+  ep 14/20 loss 0.2160  (44s)  val mean 25.6 m  median 19.3 m  p90 49.3 m
+  ep 15/20 loss 0.1923  (41s)  val mean 25.3 m  median 19.2 m  p90 48.1 m
+  ep 16/20 loss 0.1845  (41s)  val mean 24.9 m  median 18.3 m  p90 49.7 m
+  ep 17/20 loss 0.1788  (40s)  val mean 24.3 m  median 17.6 m  p90 48.5 m
+  ep 18/20 loss 0.1735  (40s)  val mean 24.2 m  median 17.6 m  p90 45.8 m
+  ep 19/20 loss 0.1708  (41s)  val mean 24.0 m  median 16.9 m  p90 46.2 m
+  ep 20/20 loss 0.1733  (42s)  val mean 23.8 m  median 16.7 m  p90 45.8 m
+[C5_swin_t] done in 14.9 min -> /Users/l/CIS5190/REAL_project/experiments/C5_swin_t

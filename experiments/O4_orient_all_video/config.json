@@ -1,0 +1,16 @@
+{
+  "name": "O4_orient_all_video",
+  "train_csv": "all.csv,video_frames.csv",
+  "val_csv": "",
+  "extra_eval": "",
+  "epochs": 10,
+  "lr": 0.001,
+  "batch_size": 64,
+  "max_rot": 10.0,
+  "workers": 2,
+  "device": "mps",
+  "seed": 0,
+  "kind": "orient",
+  "orient_arch": "mobilenet_v3_small",
+  "n_train": 3599
+}

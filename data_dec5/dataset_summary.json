@@ -1,0 +1,81 @@
+{
+  "raw_images": 269,
+  "kept_images": 269,
+  "dropped": {},
+  "capture_points": 45,
+  "images_per_capture_point": 5.977777777777778,
+  "per_split": {
+    "test": 43,
+    "train": 183,
+    "val": 43
+  },
+  "capture_points_per_split": {
+    "train": 30,
+    "val": 9,
+    "test": 6,
+    "external": 0
+  },
+  "per_source": {
+    "supplement": 269
+  },
+  "per_source_split": {
+    "supplement/test": 43,
+    "supplement/train": 183,
+    "supplement/val": 43
+  },
+  "gps_error_m": {
+    "count": 269.0,
+    "mean": 7.28,
+    "std": 4.07,
+    "min": 1.7,
+    "25%": 4.7,
+    "50%": 7.09,
+    "75%": 8.95,
+    "max": 35.41
+  },
+  "lat_range": [
+    39.952283333333334,
+    39.95291944444445
+  ],
+  "lon_range": [
+    -75.19232222222223,
+    -75.19137500000001
+  ],
+  "extent_m": {
+    "east_west": 80.74058593350603,
+    "north_south": 70.73232833802993
+  },
+  "mean_latlon": [
+    39.952622697232556,
+    -75.19193350888064
+  ],
+  "std_latlon": [
+    0.00018092859612992517,
+    0.00029136896579277894
+  ],
+  "date_range": [
+    "2026-12-05 12:49:42",
+    "2026-12-05 13:17:02"
+  ],
+  "capture_dates": {
+    "2026-12-05": 269
+  },
+  "devices": {
+    "iPhone 17 Pro": 269
+  },
+  "settings": {
+    "data": "data_dec5",
+    "max_gps_error": 50.0,
+    "gap_s": 6.0,
+    "gap_m": Infinity,
+    "val": 0.15,
+    "test": 0.15,
+    "seed": 5190
+  },
+  "region_bbox": {
+    "lat_min": 39.9494,
+    "lat_max": 39.9541,
+    "lon_min": -75.1945,
+    "lon_max": -75.1883
+  }
+}

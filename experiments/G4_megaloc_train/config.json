@@ -1,0 +1,9 @@
+{
+  "name": "G4_megaloc_train",
+  "csv": "train.csv",
+  "arch": "megaloc",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1031,
+  "dim": 8448
+}

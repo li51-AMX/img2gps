@@ -1,0 +1,35 @@
+Third-party model weights shipped in submission/model.pth, submission_boq/model.pth and data_download/pretrained/
+(used frozen; architectures re-implemented in submission/model.py from the authors' code):
+
+1. MegaLoc -- https://github.com/gmberton/MegaLoc, weights https://huggingface.co/gberton/MegaLoc
+   G. Berton, C. Masone. "MegaLoc: One Retrieval to Place Them All." arXiv:2502.17237, 2025.
+   MIT License, Copyright (c) 2024 Gabriele Berton, Carlo Masone
+
+2. BoQ (Bag-of-Queries) -- https://github.com/amaralibey/Bag-of-Queries
+   A. Ali-bey, B. Chaib-draa, P. Giguere. "BoQ: A Place is Worth a Bag of Learnable Queries." CVPR 2024.
+   MIT License, Copyright (c) 2024 Amar Ali-bey
+
+3. DINOv2 ViT-B/14 (data_download/pretrained/dinov2_vitb14_pretrain.pth; also the backbone both models
+   above were fine-tuned from) -- https://github.com/facebookresearch/dinov2
+   M. Oquab et al. "DINOv2: Learning Robust Visual Features without Supervision." TMLR 2024.
+   Apache License 2.0, Copyright (c) Meta Platforms, Inc. and affiliates
+
+4. torchvision ImageNet weights (MobileNetV3-Small, initialisation of the orientation network) -- BSD 3-Clause.
+
+Evaluated only, not shipped: SALAD (https://github.com/serizba/salad, GPL-3.0).
+
+--- MIT License (applies to 1 and 2, with the copyright lines above) ---
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

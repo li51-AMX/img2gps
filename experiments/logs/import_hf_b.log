@@ -1,0 +1,104 @@
+[tianyi-in-the-bush/penncampus_image2gps_larger_merged_cleaned] 5 shards, 2090 MB, partial=False
+    shard 1/5 done, 1907 images, 0 errors, 15s
+    shard 2/5 done, 3814 images, 0 errors, 47s
+    shard 3/5 done, 5720 images, 0 errors, 63s
+    shard 4/5 done, 7626 images, 0 errors, 81s
+    shard 5/5 done, 9532 images, 0 errors, 97s
+[tianyi-in-the-bush/penncampus_image2gps_larger_merged_cleaned] wrote 9532 rows (0 errors) in 97s
+[Willh96/image2gps_compressed_dataset] 5 shards, 1361 MB, partial=False
+    shard 1/5 done, 291 images, 0 errors, 5s
+    shard 2/5 done, 1069 images, 0 errors, 25s
+    shard 3/5 done, 1846 images, 0 errors, 52s
+    shard 4/5 done, 2623 images, 0 errors, 71s
+    shard 5/5 done, 2914 images, 0 errors, 82s
+[Willh96/image2gps_compressed_dataset] wrote 2914 rows (0 errors) in 82s
+[suhaoyu/Image2GPS] 7 shards, 4384 MB, partial=False
+    shard 1/7 done, 670 images, 0 errors, 12s
+    download failed (The read operation timed out); retry 1/4
+    shard 2/7 done, 998 images, 0 errors, 5051s
+    shard 3/7 done, 1990 images, 0 errors, 5064s
+    shard 4/7 done, 2386 images, 0 errors, 5127s
+    shard 5/7 done, 2602 images, 0 errors, 5150s
+    shard 6/7 done, 2652 images, 0 errors, 5159s
+    shard 7/7 done, 2822 images, 0 errors, 5170s
+[suhaoyu/Image2GPS] wrote 2822 rows (0 errors) in 5170s
+[LarryD123/Image2GPS_combined] 8 shards, 5558 MB, partial=True
+    shard 1/8 done, 418 images, 0 errors, 25s
+    shard 2/8 done, 760 images, 0 errors, 44s
+    shard 3/8 done, 1178 images, 0 errors, 64s
+    shard 4/8 done, 1595 images, 0 errors, 86s
+    shard 5/8 done, 2049 images, 0 errors, 105s
+    shard 6/8 done, 2277 images, 0 errors, 144s
+    shard 7/8 done, 2353 images, 0 errors, 158s
+    shard 8/8 done, 2466 images, 0 errors, 189s
+[LarryD123/Image2GPS_combined] wrote 2466 rows (0 errors) in 189s
+[solemnwind/penn-engineering-img2gps] 2 shards, 828 MB, partial=False
+    shard 1/2 done, 1200 images, 0 errors, 19s
+    shard 2/2 done, 1940 images, 0 errors, 30s
+[solemnwind/penn-engineering-img2gps] wrote 1940 rows (0 errors) in 30s
+[JX128/image2GPS_project_dataset_grouped] 52 shards, 23081 MB, partial=False
+    shard 1/52 done, 71 images, 0 errors, 29s
+    shard 2/52 done, 142 images, 0 errors, 55s
+    shard 3/52 done, 213 images, 0 errors, 65s
+    shard 4/52 done, 284 images, 0 errors, 80s
+    shard 5/52 done, 354 images, 0 errors, 92s
+    shard 6/52 done, 424 images, 0 errors, 101s
+    shard 7/52 done, 494 images, 0 errors, 111s
+    shard 8/52 done, 557 images, 0 errors, 132s
+    shard 9/52 done, 620 images, 0 errors, 158s
+    shard 10/52 done, 683 images, 0 errors, 182s
+    shard 11/52 done, 746 images, 0 errors, 206s
+    shard 12/52 done, 809 images, 0 errors, 222s
+    shard 13/52 done, 872 images, 0 errors, 245s
+    shard 14/52 done, 935 images, 0 errors, 266s
+    shard 15/52 done, 998 images, 0 errors, 281s
+    shard 16/52 done, 1061 images, 0 errors, 290s
+    shard 17/52 done, 1124 images, 0 errors, 306s
+    shard 18/52 done, 1186 images, 0 errors, 325s
+    shard 19/52 done, 1248 images, 0 errors, 338s
+    shard 20/52 done, 1310 images, 0 errors, 345s
+    shard 21/52 done, 1372 images, 0 errors, 355s
+    shard 22/52 done, 1434 images, 0 errors, 363s
+    shard 23/52 done, 1496 images, 0 errors, 374s
+    shard 24/52 done, 1558 images, 0 errors, 385s
+    shard 25/52 done, 1620 images, 0 errors, 404s
+    shard 26/52 done, 1682 images, 0 errors, 422s
+    shard 27/52 done, 1744 images, 0 errors, 437s
+    shard 28/52 done, 1806 images, 0 errors, 459s
+    shard 29/52 done, 1868 images, 0 errors, 470s
+    shard 30/52 done, 1930 images, 0 errors, 482s
+    shard 31/52 done, 1992 images, 0 errors, 493s
+    shard 32/52 done, 2054 images, 0 errors, 516s
+    shard 33/52 done, 2116 images, 0 errors, 524s
+    shard 34/52 done, 2178 images, 0 errors, 533s
+    shard 35/52 done, 2240 images, 0 errors, 551s
+    shard 36/52 done, 2302 images, 0 errors, 567s
+    shard 37/52 done, 2364 images, 0 errors, 577s
+    shard 38/52 done, 2426 images, 0 errors, 588s
+    shard 39/52 done, 2488 images, 0 errors, 600s
+    shard 40/52 done, 2550 images, 0 errors, 611s
+    shard 41/52 done, 2612 images, 0 errors, 623s
+    shard 42/52 done, 2674 images, 0 errors, 637s
+    shard 43/52 done, 2736 images, 0 errors, 649s
+    shard 44/52 done, 2798 images, 0 errors, 662s
+    shard 45/52 done, 2860 images, 0 errors, 679s
+    shard 46/52 done, 2922 images, 0 errors, 694s
+    shard 47/52 done, 2984 images, 0 errors, 707s
+    shard 48/52 done, 3046 images, 0 errors, 718s
+    shard 49/52 done, 3108 images, 0 errors, 732s
+    shard 50/52 done, 3170 images, 0 errors, 743s
+    shard 51/52 done, 3231 images, 0 errors, 752s
+    shard 52/52 done, 3292 images, 0 errors, 760s
+[JX128/image2GPS_project_dataset_grouped] wrote 3292 rows (0 errors) in 761s
+[ryanzho/img2gps] 18 shards, 9111 MB, partial=False
+    shard 1/18 done, 62 images, 0 errors, 22s
+    shard 2/18 done, 124 images, 0 errors, 33s
+    shard 3/18 done, 186 images, 0 errors, 46s
+    shard 4/18 done, 248 images, 0 errors, 72s
+    shard 5/18 done, 310 images, 0 errors, 108s
+    shard 6/18 done, 372 images, 0 errors, 129s
+    shard 7/18 done, 434 images, 0 errors, 140s
+    shard 8/18 done, 496 images, 0 errors, 152s
+    shard 9/18 done, 558 images, 0 errors, 225s
+/opt/local/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-p4fpwrju', '/mp-xj_x9wma', '/mp-rjcqnbir', '/mp-bm4j9_ch', '/mp-jf62r_nd'}
+  warnings.warn(

@@ -1,0 +1,33 @@
+Downloading: "https://download.pytorch.org/models/convnext_small-0c510722.pth" to /Users/l/.cache/torch/hub/checkpoints/convnext_small-0c510722.pth
+  0%|          | 0.00/192M [00:00<?, ?B/s]  0%|          | 128k/192M [00:00<04:03, 826kB/s]  0%|          | 256k/192M [00:00<06:19, 529kB/s]  0%|          | 384k/192M [00:00<05:31, 605kB/s]  0%|          | 512k/192M [00:00<04:21, 768kB/s]  0%|          | 768k/192M [00:00<03:41, 903kB/s]  1%|          | 1.00M/192M [00:01<03:04, 1.08MB/s]  1%|          | 1.12M/192M [00:01<03:24, 975kB/s]   1%|          | 1.50M/192M [00:01<02:24, 1.38MB/s]  1%|          | 1.75M/192M [00:01<02:20, 1.41MB/s]  1%|          | 2.00M/192M [00:01<02:21, 1.40MB/s]  1%|          | 2.25M/192M [00:02<02:25, 1.36MB/s]  1%|▏         | 2.50M/192M [00:02<02:23, 1.38MB/s]  1%|▏         | 2.75M/192M [00:02<02:20, 1.41MB/s]  2%|▏         | 3.00M/192M [00:02<02:18, 1.43MB/s]  2%|▏         | 3.25M/192M [00:02<02:16, 1.44MB/s]  2%|▏         | 3.50M/192M [00:02<02:16, 1.45MB/s]  2%|▏         | 3.75M/192M [00:03<02:15, 1.46MB/s]  2%|▏         | 4.00M/192M [00:03<02:33, 1.28MB/s]  2%|▏         | 4.25M/192M [00:03<02:20, 1.40MB/s]  2%|▏         | 4.50M/192M [00:03<02:29, 1.31MB/s]  3%|▎         | 4.88M/192M [00:03<02:10, 1.50MB/s]  3%|▎         | 5.25M/192M [00:04<01:45, 1.85MB/s]  3%|▎         | 5.62M/192M [00:04<01:32, 2.11MB/s]  3%|▎         | 5.88M/192M [00:04<01:28, 2.21MB/s]  3%|▎         | 6.25M/192M [00:04<01:20, 2.42MB/s]  3%|▎         | 6.62M/192M [00:04<01:12, 2.67MB/s]  4%|▎         | 7.00M/192M [00:04<01:06, 2.92MB/s]  4%|▍         | 7.38M/192M [00:04<01:01, 3.16MB/s]  4%|▍         | 7.88M/192M [00:04<00:54, 3.52MB/s]  4%|▍         | 8.38M/192M [00:05<00:49, 3.92MB/s]  5%|▍         | 9.00M/192M [00:05<00:42, 4.47MB/s]  5%|▌         | 9.62M/192M [00:05<00:38, 4.99MB/s]  5%|▌         | 10.4M/192M [00:05<00:33, 5.63MB/s]  6%|▌         | 11.2M/192M [00:05<00:29, 6.43MB/s]  6%|▋         | 12.2M/192M [00:05<00:25, 7.31MB/s]  7%|▋         | 13.2M/192M [00:05<00:23, 7.92MB/s]  7%|▋         | 14.4M/192M [00:05<00:20, 8.98MB/s]  8%|▊         | 15.6M/192M [00:05<00:18, 10.0MB/s]  9%|▉         | 17.0M/192M [00:06<00:16, 11.1MB/s] 10%|▉         | 18.6M/192M [00:06<00:14, 12.6MB/s] 10%|█         | 20.1M/192M [00:06<00:13, 13.4MB/s] 11%|█▏        | 21.9M/192M [00:06<00:12, 14.7MB/s] 12%|█▏        | 23.9M/192M [00:06<00:10, 16.3MB/s] 14%|█▎        | 26.1M/192M [00:06<00:09, 18.2MB/s] 15%|█▌        | 28.9M/192M [00:06<00:08, 21.2MB/s] 17%|█▋        | 32.0M/192M [00:06<00:06, 24.4MB/s] 18%|█▊        | 35.4M/192M [00:06<00:05, 27.5MB/s] 20%|██        | 38.9M/192M [00:06<00:05, 30.0MB/s] 22%|██▏       | 42.6M/192M [00:07<00:04, 32.5MB/s] 24%|██▍       | 45.9M/192M [00:07<00:04, 32.8MB/s] 26%|██▌       | 49.8M/192M [00:07<00:04, 34.8MB/s] 28%|██▊       | 54.1M/192M [00:07<00:03, 38.0MB/s] 31%|███       | 58.6M/192M [00:07<00:03, 40.5MB/s] 33%|███▎      | 63.6M/192M [00:07<00:03, 43.9MB/s] 36%|███▌      | 69.2M/192M [00:07<00:02, 48.3MB/s] 39%|███▉      | 75.2M/192M [00:07<00:02, 52.5MB/s] 43%|████▎     | 81.9M/192M [00:07<00:02, 56.8MB/s] 46%|████▌     | 87.4M/192M [00:08<00:02, 44.4MB/s] 50%|████▉     | 95.1M/192M [00:08<00:01, 53.5MB/s] 54%|█████▍    | 104M/192M [00:08<00:01, 62.3MB/s]  59%|█████▉    | 113M/192M [00:08<00:01, 71.8MB/s] 64%|██████▍   | 123M/192M [00:08<00:00, 81.0MB/s] 69%|██████▉   | 133M/192M [00:08<00:00, 87.4MB/s] 75%|███████▍  | 143M/192M [00:08<00:00, 92.8MB/s] 79%|███████▉  | 152M/192M [00:08<00:00, 88.4MB/s] 85%|████████▌ | 164M/192M [00:08<00:00, 97.6MB/s] 91%|█████████ | 174M/192M [00:08<00:00, 99.2MB/s] 96%|█████████▋| 185M/192M [00:09<00:00, 104MB/s] 100%|██████████| 192M/192M [00:09<00:00, 22.0MB/s]
+[C7_convnext_small] convnext_small (49.5M params) on mps; 1031 train imgs, 32 steps/epoch
+Python(78346) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(78347) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(78348) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(78349) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  ep  1/20 loss 0.7801  (85s)  val mean 56.4 m  median 48.9 m  p90 102.9 m
+  ep  2/20 loss 0.6200  (68s)  val mean 49.7 m  median 40.6 m  p90 94.0 m
+  ep  3/20 loss 0.4816  (67s)  val mean 67.3 m  median 59.2 m  p90 118.8 m
+  ep  4/20 loss 0.4369  (68s)  val mean 42.3 m  median 35.4 m  p90 82.9 m
+  ep  5/20 loss 0.3569  (68s)  val mean 35.4 m  median 29.3 m  p90 63.2 m
+  ep  6/20 loss 0.3244  (72s)  val mean 29.6 m  median 23.1 m  p90 60.6 m
+  ep  7/20 loss 0.2831  (75s)  val mean 32.1 m  median 26.6 m  p90 58.5 m
+  ep  8/20 loss 0.2632  (81s)  val mean 29.9 m  median 24.1 m  p90 58.4 m
+  ep  9/20 loss 0.2340  (79s)  val mean 30.6 m  median 25.9 m  p90 56.1 m
+  ep 10/20 loss 0.2103  (79s)  val mean 26.0 m  median 20.0 m  p90 51.4 m
+  ep 11/20 loss 0.1948  (82s)  val mean 28.2 m  median 22.8 m  p90 56.2 m
+  ep 12/20 loss 0.1775  (81s)  val mean 24.4 m  median 18.9 m  p90 51.0 m
+  ep 13/20 loss 0.1609  (81s)  val mean 22.7 m  median 16.0 m  p90 49.5 m
+  ep 14/20 loss 0.1508  (84s)  val mean 21.9 m  median 16.0 m  p90 47.0 m
+  ep 15/20 loss 0.1303  (92s)  val mean 21.6 m  median 16.6 m  p90 41.0 m
+  ep 16/20 loss 0.1199  (86s)  val mean 21.4 m  median 16.1 m  p90 44.0 m
+  ep 17/20 loss 0.1198  (84s)  val mean 21.4 m  median 16.5 m  p90 41.9 m
+  ep 18/20 loss 0.1096  (110s)  val mean 20.8 m  median 16.1 m  p90 42.6 m
+  ep 19/20 loss 0.1076  (138s)  val mean 20.6 m  median 15.7 m  p90 42.0 m
+  ep 20/20 loss 0.1007  (90s)  val mean 20.7 m  median 16.2 m  p90 41.8 m
+Python(19888) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(19889) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(19890) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(19891) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  TEST mean 17.6 m  median 13.2 m
+[C7_convnext_small] done in 29.9 min -> /Users/l/CIS5190/REAL_project/experiments/C7_convnext_small

@@ -1,0 +1,35 @@
+  ep  1 loss 0.5496  val acc 0.8917
+  ep  2 loss 0.1911  val acc 0.9585
+  ep  3 loss 0.1182  val acc 0.9758
+  ep  4 loss 0.0821  val acc 0.9977
+  ep  5 loss 0.0650  val acc 0.9942
+  ep  6 loss 0.0489  val acc 0.9942
+  ep  7 loss 0.0366  val acc 1.0000
+  ep  8 loss 0.0420  val acc 1.0000
+  ep  9 loss 0.0429  val acc 1.0000
+  ep 10 loss 0.0307  val acc 1.0000
+{
+ "train_s": 110.07846808433533,
+ "val": {
+  "n": 217,
+  "acc_per_rotation": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "acc": 1.0,
+  "errors": 0
+ },
+ "extra": {
+  "n": 409,
+  "acc_per_rotation": [
+   0.978,
+   0.9804,
+   0.9878,
+   0.9731
+  ],
+  "acc": 0.9798,
+  "errors": 33
+ }
+}

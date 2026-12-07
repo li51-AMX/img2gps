@@ -1,0 +1,104 @@
+id,zone,priority,side,zone_desc,lat,lon,our_photos_15m,collectors_15m
+A01,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952816,-75.19198,13,1
+A02,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952719,-75.192,26,1
+A03,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952638,-75.192017,35,1
+A04,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952902,-75.191964,0,0
+A05,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952683,-75.191593,18,1
+A06,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952696,-75.191699,12,1
+A07,A,1,block side,"Walnut St, 34th → Woodland Walk",39.95271,-75.191805,10,1
+A08,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952844,-75.191558,0,0
+A09,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952857,-75.191665,0,0
+A10,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952871,-75.191771,0,0
+A11,A,2,far sidewalk (across boundary street),"Walnut St, 34th → Woodland Walk",39.952816,-75.191381,2,1
+A12,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952659,-75.191892,23,1
+A13,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952639,-75.191379,28,1
+A14,A,1,block side,"Walnut St, 34th → Woodland Walk",39.952653,-75.191486,24,1
+B01,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.952328,-75.192191,29,2
+B02,B,1,block side,34th St at Chancellor Walk,39.952312,-75.192065,47,2
+B03,B,1,block side,34th St at Chancellor Walk,39.952299,-75.191962,45,2
+B04,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.952413,-75.192271,7,1
+B05,B,1,block side,34th St at Chancellor Walk,39.952558,-75.192034,28,1
+B06,B,1,block side,34th St at Chancellor Walk,39.952477,-75.192052,33,2
+B07,B,1,block side,34th St at Chancellor Walk,39.952397,-75.192069,47,2
+B08,B,1,block side,34th St at Chancellor Walk,39.952235,-75.192103,38,2
+B09,B,1,block side,34th St at Chancellor Walk,39.952154,-75.19212,24,1
+B10,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.952504,-75.19226,7,1
+B11,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.952341,-75.192295,3,1
+B12,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.952261,-75.192311,5,1
+B13,B,2,far sidewalk (across boundary street),34th St at Chancellor Walk,39.95218,-75.192328,6,1
+C01,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.951242,-75.192634,0,0
+C02,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.951229,-75.192527,18,1
+C03,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.951217,-75.192426,26,1
+C04,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950439,-75.192481,40,2
+C05,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950355,-75.192503,0,0
+C06,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950472,-75.192688,0,0
+C07,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950384,-75.192711,0,0
+C08,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950332,-75.192327,0,0
+C09,C,2,block side,"34th St, Smith Walk → Spruce St",39.951523,-75.192253,30,1
+C10,C,2,block side,"34th St, Smith Walk → Spruce St",39.951443,-75.19227,16,1
+C11,C,2,block side,"34th St, Smith Walk → Spruce St",39.951363,-75.192287,10,1
+C12,C,2,block side,"34th St, Smith Walk → Spruce St",39.951283,-75.192304,8,1
+C13,C,2,block side,"34th St, Smith Walk → Spruce St",39.951204,-75.192322,23,1
+C14,C,2,block side,"34th St, Smith Walk → Spruce St",39.951103,-75.192342,29,1
+C15,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.95147,-75.192478,5,1
+C16,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.95139,-75.192495,3,1
+C17,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.95131,-75.192512,3,1
+C18,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.951127,-75.192551,19,1
+C19,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950375,-75.192603,0,0
+C20,C,2,block side,"34th St, Smith Walk → Spruce St",39.950503,-75.192324,43,2
+C21,C,2,block side,"34th St, Smith Walk → Spruce St",39.950524,-75.192483,49,2
+C22,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950548,-75.19263,31,2
+C23,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950632,-75.192659,2,1
+C24,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950715,-75.192641,17,1
+C25,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950797,-75.192623,22,1
+C26,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.95088,-75.192605,24,1
+C27,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950963,-75.192586,20,1
+C28,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.951045,-75.192568,23,1
+C29,C,2,block side,"34th St, Smith Walk → Spruce St",39.950974,-75.19241,27,1
+C30,C,2,block side,"34th St, Smith Walk → Spruce St",39.950885,-75.192428,35,1
+C31,C,2,block side,"34th St, Smith Walk → Spruce St",39.950797,-75.192446,32,1
+C32,C,2,block side,"34th St, Smith Walk → Spruce St",39.950708,-75.192464,30,1
+C33,C,2,block side,"34th St, Smith Walk → Spruce St",39.95062,-75.192483,61,2
+C34,C,3,far sidewalk (across boundary street),"34th St, Smith Walk → Spruce St",39.950312,-75.192708,0,0
+D01,D,3,block side,"33rd St, east (far) sidewalk",39.952165,-75.190229,40,1
+D02,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.951851,-75.19008,1,1
+D03,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.951923,-75.190065,0,0
+D04,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.951995,-75.19005,0,0
+D05,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.952067,-75.190035,0,0
+D06,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.952139,-75.190021,1,1
+D07,D,4,far sidewalk (across boundary street),"33rd St, east (far) sidewalk",39.9518,-75.189973,0,0
+E01,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951019,-75.19147,48,1
+E02,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.95142,-75.190542,30,1
+E03,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950728,-75.191381,32,1
+E04,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.95084,-75.191248,33,1
+E05,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950904,-75.191171,24,1
+E06,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950969,-75.191093,32,1
+E07,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951033,-75.191015,36,1
+E08,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951097,-75.190938,32,1
+E09,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951161,-75.190861,36,2
+E10,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951218,-75.190797,34,2
+E11,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951276,-75.190731,50,2
+E12,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951335,-75.190666,47,2
+E13,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.950729,-75.191094,0,0
+E14,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.950793,-75.191016,0,0
+E15,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.950858,-75.190939,0,0
+E16,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.950922,-75.190861,0,0
+E17,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.950986,-75.190783,0,0
+E18,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.951052,-75.190705,0,0
+E19,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.951111,-75.190638,0,0
+E20,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.951169,-75.190572,1,1
+E21,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.95154,-75.191476,60,1
+E22,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951527,-75.191368,48,1
+E23,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951515,-75.19126,56,1
+E24,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951502,-75.191151,50,1
+E25,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.95149,-75.191043,62,1
+E26,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951477,-75.190935,67,1
+E27,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951463,-75.190821,50,1
+E28,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951448,-75.190707,44,2
+E29,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.95137,-75.190843,71,2
+E30,E,3,far sidewalk (across boundary street),"33rd St bend, Smith Walk → Spruce St",39.951106,-75.190783,28,2
+E31,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950998,-75.191295,29,2
+E32,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950947,-75.191415,38,2
+E33,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950875,-75.191361,43,2
+E34,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.950762,-75.191278,32,1
+E35,E,2,block side,"33rd St bend, Smith Walk → Spruce St",39.951234,-75.191484,32,1

@@ -1,0 +1,23 @@
+[D_dinov2_lr3e-4] dinov2_vits14 (21.6M params) on mps; 1031 train imgs, 32 steps/epoch
+  ep  1/20 loss 1.4237  (33s)  val mean 113.2 m  median 113.3 m  p90 166.6 m
+  ep  2/20 loss 1.0504  (31s)  val mean 93.0 m  median 84.1 m  p90 159.6 m
+  ep  3/20 loss 0.9189  (32s)  val mean 89.7 m  median 78.0 m  p90 168.0 m
+  ep  4/20 loss 0.8743  (35s)  val mean 106.0 m  median 97.3 m  p90 192.9 m
+  ep  5/20 loss 0.8021  (37s)  val mean 76.5 m  median 66.5 m  p90 139.1 m
+  ep  6/20 loss 0.7755  (38s)  val mean 66.4 m  median 63.6 m  p90 99.5 m
+  ep  7/20 loss 0.7050  (37s)  val mean 68.1 m  median 66.0 m  p90 126.1 m
+  ep  8/20 loss 0.6343  (36s)  val mean 59.0 m  median 53.0 m  p90 98.9 m
+  ep  9/20 loss 0.6228  (36s)  val mean 67.2 m  median 61.1 m  p90 122.9 m
+  ep 10/20 loss 0.5550  (37s)  val mean 50.3 m  median 44.1 m  p90 88.2 m
+  ep 11/20 loss 0.5215  (39s)  val mean 45.4 m  median 39.4 m  p90 81.6 m
+  ep 12/20 loss 0.4892  (45s)  val mean 44.8 m  median 36.8 m  p90 88.1 m
+  ep 13/20 loss 0.4354  (39s)  val mean 39.4 m  median 31.2 m  p90 73.2 m
+  ep 14/20 loss 0.4010  (40s)  val mean 38.2 m  median 33.1 m  p90 71.7 m
+  ep 15/20 loss 0.3790  (40s)  val mean 37.0 m  median 30.5 m  p90 69.3 m
+  ep 16/20 loss 0.3510  (38s)  val mean 36.3 m  median 29.9 m  p90 65.9 m
+  ep 17/20 loss 0.3252  (38s)  val mean 34.3 m  median 28.6 m  p90 66.3 m
+  ep 18/20 loss 0.3147  (39s)  val mean 32.5 m  median 24.5 m  p90 64.2 m
+  ep 19/20 loss 0.3107  (38s)  val mean 32.8 m  median 25.3 m  p90 65.8 m
+  ep 20/20 loss 0.3018  (38s)  val mean 32.8 m  median 25.0 m  p90 67.8 m
+  TEST mean 29.6 m  median 23.0 m
+[D_dinov2_lr3e-4] done in 13.3 min -> /Users/l/CIS5190/REAL_project/experiments/D_dinov2_lr3e-4

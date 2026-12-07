@@ -1,0 +1,9 @@
+{
+  "name": "G2_vitb_all",
+  "csv": "all.csv",
+  "arch": "dinov2_vitb14",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 1482,
+  "dim": 1536
+}

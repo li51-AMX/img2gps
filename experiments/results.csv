@@ -1,0 +1,45 @@
+name,arch,target,loss,aug,exif_transpose,optimizer,lr,sched,epochs,batch_size,train,n_train,params_M,train_min,val_mean_m,val_median_m,val_p90_m,best_val_mean_m,best_epoch,test_mean_m,test_median_m,notes
+A1_baseline_recipe_s0,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,55.24,50.17,94.81,55.24,2,nan,nan,
+A2_upright_s0,resnet18,latlon_std,mse,none,True,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,50.73,44.94,94.23,50.73,2,nan,nan,
+A3_recipe_s0,resnet18,latlon_std,mse,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.4,37.53,33.66,72.21,37.53,15,nan,nan,
+A4_metric_dist_s0,resnet18,metric,dist,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.5,35.09,29.27,70.04,35.09,15,nan,nan,
+A5_aug_light_s0,resnet18,metric,dist,light,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.5,34.43,28.87,66.96,33.9,13,nan,nan,
+A6_aug_strong_s0,resnet18,metric,dist,strong,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.9,33.23,27.12,56.75,33.23,15,nan,nan,
+A1_baseline_recipe_s1,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,50.9,46.71,91.28,50.9,2,nan,nan,
+A2_upright_s1,resnet18,latlon_std,mse,none,True,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,56.21,50.07,99.6,56.21,2,nan,nan,
+A3_recipe_s1,resnet18,latlon_std,mse,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.5,37.09,31.4,71.17,37.09,15,nan,nan,
+A4_metric_dist_s1,resnet18,metric,dist,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.7,36.65,30.37,71.3,36.65,15,nan,nan,
+A5_aug_light_s1,resnet18,metric,dist,light,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.7,33.2,26.99,64.55,33.2,15,nan,nan,
+A6_aug_strong_s1,resnet18,metric,dist,strong,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.7,35.02,28.42,68.51,35.02,15,nan,nan,
+A1_baseline_recipe_s2,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,60.28,56.68,116.29,60.28,2,nan,nan,
+A2_upright_s2,resnet18,latlon_std,mse,none,True,adam,0.001,step,2,32,train.csv,1031,11.18,0.4,50.54,47.32,88.41,50.54,2,nan,nan,
+A3_recipe_s2,resnet18,latlon_std,mse,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.7,35.91,30.38,66.16,35.83,13,nan,nan,
+A4_metric_dist_s2,resnet18,metric,dist,none,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.5,36.98,31.24,70.34,36.98,15,nan,nan,
+A5_aug_light_s2,resnet18,metric,dist,light,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.8,34.02,28.61,64.19,33.89,13,nan,nan,
+A6_aug_strong_s2,resnet18,metric,dist,strong,True,adamw,0.0003,cosine,15,32,train.csv,1031,11.18,2.9,35.79,32.36,66.42,35.79,15,nan,nan,
+L2_random_split,resnet18,metric,dist,strong,True,adamw,0.0003,cosine,15,32,train_random.csv,1031,11.18,2.7,30.53,24.78,58.88,30.53,15,nan,nan,
+C1_resnet50,resnet50,metric,dist,strong,True,adamw,0.0003,cosine,20,32,train.csv,1031,23.51,14.0,26.1,19.49,53.1,25.98,19,nan,nan,
+C2_efficientnet_b0,efficientnet_b0,metric,dist,strong,True,adamw,0.001,cosine,20,32,train.csv,1031,4.01,6.8,25.08,18.88,49.41,24.72,19,nan,nan,
+C3_convnext_tiny,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,train.csv,1031,27.82,18.3,21.73,14.82,53.12,21.73,20,nan,nan,
+C4_efficientnet_v2_s,efficientnet_v2_s,metric,dist,strong,True,adamw,0.001,cosine,20,32,train.csv,1031,20.18,13.1,21.2,17.15,42.59,21.19,19,nan,nan,
+C5_swin_t,swin_t,metric,dist,strong,True,adamw,0.0002,cosine,20,32,train.csv,1031,27.52,14.9,23.84,16.68,45.84,23.84,20,nan,nan,
+T1_baseline_recipe_s0,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,1.5,55.24,50.17,94.81,55.24,2,51.7,45.13,
+T1_baseline_recipe_s1,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,1.1,50.9,46.71,91.28,50.9,2,47.89,44.2,
+T1_baseline_recipe_s2,resnet18,latlon_std,mse,none,False,adam,0.001,step,2,32,train.csv,1031,11.18,1.2,60.28,56.68,116.29,60.28,2,60.08,53.79,
+F1_convnext_tiny_all,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,all.csv,1482,27.82,27.4,nan,nan,nan,inf,,nan,nan,final submission model: all labelled data
+F2_efficientnet_v2_s_all,efficientnet_v2_s,metric,dist,strong,True,adamw,0.001,cosine,20,32,all.csv,1482,20.18,17.5,nan,nan,nan,inf,,nan,nan,ensemble member: all labelled data
+_bench,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,1,32,"train.csv,ext_hf.csv",960,27.82,0.7,nan,nan,nan,inf,,nan,nan,
+_bench,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,1,32,"train.csv,ext_hf.csv",960,27.82,0.6,nan,nan,nan,inf,,nan,nan,
+X1_convnext_tiny_ext,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,6,32,"train.csv,ext_train.csv",41080,27.82,187.3,8.39,6.05,14.47,8.39,6,9.31,6.81,train + 40k public HF images
+F3_convnext_tiny_all_ext,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,6,32,"all.csv,ext_hf.csv",42866,27.82,191.1,nan,nan,nan,inf,,nan,nan,final: all our data + 41k public HF images
+LOCO_c1,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,loco_c1_train.csv,1042,27.82,13.5,nan,nan,nan,inf,,81.98,74.2,leave-one-collector-out: held out c1
+LOCO_clara,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,loco_clara_train.csv,964,27.82,14.2,nan,nan,nan,inf,,101.42,94.37,leave-one-collector-out: held out clara
+LOCO_internal,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,loco_internal_train.csv,938,27.82,12.9,nan,nan,nan,inf,,55.16,54.8,leave-one-collector-out: held out internal
+D_dinov2_lr5e-5,dinov2_vits14,metric,dist,strong,True,adamw,5e-05,cosine,20,32,train.csv,1031,21.63,12.7,34.47,30.4,65.33,34.25,19,30.32,26.49,"DINOv2 ViT-S/14, llrd 0.75, drop path 0.1"
+D_dinov2_lr1e-4,dinov2_vits14,metric,dist,strong,True,adamw,0.0001,cosine,20,32,train.csv,1031,21.63,13.3,29.55,25.7,57.36,29.49,18,24.63,20.16,"DINOv2 ViT-S/14, llrd 0.75, drop path 0.1"
+C6_convnext_tiny_pointmedian,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,20,32,train.csv,1031,27.82,14.3,21.94,15.23,51.9,21.94,20,18.86,14.71,C3 + capture-point median labels
+D_dinov2_lr3e-4,dinov2_vits14,metric,dist,strong,True,adamw,0.0003,cosine,20,32,train.csv,1031,21.63,13.3,32.77,24.95,67.82,32.47,18,29.64,22.97,"DINOv2 ViT-S/14, llrd 0.85, drop path 0.1"
+C7_convnext_small,convnext_small,metric,dist,strong,True,adamw,0.0003,cosine,20,32,train.csv,1031,49.46,29.9,20.75,16.2,41.76,20.63,19,17.61,13.18,"bigger backbone, C3 recipe"
+V1_convnext_tiny_video,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,15,32,"train.csv,video_train.csv",2452,27.82,29.7,18.88,12.76,39.63,18.88,15,14.91,11.77,"C3 recipe + own video frames (video_train split), 15 epochs"
+F4_convnext_tiny_all_video,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,15,32,"all.csv,video_frames.csv",3599,27.82,42.6,nan,nan,nan,inf,,nan,nan,"final: all own photos + all own video frames, V1 recipe"
+V1h_convnext_tiny_halfvideo,convnext_tiny,metric,dist,strong,True,adamw,0.0003,cosine,15,32,"train.csv,video_train_half.csv",1697,27.82,19.5,21.58,14.98,43.68,21.58,15,17.11,13.6,

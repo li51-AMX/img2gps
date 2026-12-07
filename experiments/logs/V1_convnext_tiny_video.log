@@ -1,0 +1,18 @@
+[V1_convnext_tiny_video] convnext_tiny (27.8M params) on mps; 2452 train imgs, 76 steps/epoch
+  ep  1/15 loss 0.6939  (128s)  val mean 53.4 m  median 45.8 m  p90 104.0 m
+  ep  2/15 loss 0.4541  (125s)  val mean 42.1 m  median 38.1 m  p90 74.6 m
+  ep  3/15 loss 0.3717  (122s)  val mean 39.3 m  median 34.1 m  p90 73.2 m
+  ep  4/15 loss 0.3122  (118s)  val mean 39.8 m  median 32.1 m  p90 76.5 m
+  ep  5/15 loss 0.2700  (112s)  val mean 31.9 m  median 25.4 m  p90 66.8 m
+  ep  6/15 loss 0.2353  (113s)  val mean 28.8 m  median 23.6 m  p90 57.0 m
+  ep  7/15 loss 0.2048  (112s)  val mean 30.2 m  median 23.7 m  p90 56.9 m
+  ep  8/15 loss 0.1833  (113s)  val mean 25.9 m  median 20.1 m  p90 55.1 m
+  ep  9/15 loss 0.1546  (113s)  val mean 23.7 m  median 17.7 m  p90 50.5 m
+  ep 10/15 loss 0.1401  (113s)  val mean 22.1 m  median 16.5 m  p90 47.0 m
+  ep 11/15 loss 0.1249  (114s)  val mean 22.3 m  median 16.4 m  p90 43.5 m
+  ep 12/15 loss 0.1085  (114s)  val mean 20.6 m  median 14.7 m  p90 40.1 m
+  ep 13/15 loss 0.1009  (114s)  val mean 19.6 m  median 13.7 m  p90 42.5 m
+  ep 14/15 loss 0.0957  (113s)  val mean 19.0 m  median 13.3 m  p90 39.8 m
+  ep 15/15 loss 0.0886  (113s)  val mean 18.9 m  median 12.8 m  p90 39.6 m
+  TEST mean 14.9 m  median 11.8 m
+[V1_convnext_tiny_video] done in 29.7 min -> /Users/l/CIS5190/REAL_project/experiments/V1_convnext_tiny_video

@@ -1,0 +1,16 @@
+  megaloc: video_train.csv -> 1421 descriptors in 97s
+  boq: video_train.csv -> 1421 descriptors in 120s
+  boq: video_test.csv -> 409 descriptors in 34s
+frames: video_train 1421 (zone A 129, zone B 176), video_test 409; staff photos 10; errors in metres (mean)
+                                    labels  photos changed  video_train mean  video_train >25 m %  zone A  zone B  video_test mean  staff photos mean
+                        labels as recorded               0              15.3                 13.8    41.8    21.5             11.5               19.0
+                        repaired (default)              38              11.3                  7.1    15.4     9.6             11.5               18.9
+  without visual support (trajectory only)              32              12.6                 10.3    15.8    19.7             11.5               19.8
+                without capture-point vote              31              12.0                  8.9    20.0    12.0             11.5               19.7
+                 without 30 m minimum move              57              11.3                  7.2    14.5     9.5             11.4               19.0
+             without vote and minimum move              41              12.1                  9.4    20.5    11.4             11.5               19.7
+                 max walking speed 1.8 m/s              24              14.6                 14.1    28.5    25.9             11.4               20.7
+     max walking speed 2.5 m/s, slack 20 m              20              14.4                 13.7    26.7    25.9             11.5               20.3
+                     visual threshold 0.30              38              11.3                  7.1    15.4     9.6             11.5               18.9
+                     visual threshold 0.40              38              11.3                  7.1    15.4     9.6             11.5               18.9
+wrote /Users/l/CIS5190/REAL_project/experiments/label_repair_ablation.csv

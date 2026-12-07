@@ -1,0 +1,33 @@
+train,epochs,seed,test,mean_m
+"old export (upright, recorded labels, + frames)",2,0,A: Nov test split (224),96.1149352140525
+"old export (upright, recorded labels, + frames)",2,0,B: course toy photos (10),124.10110758237627
+"old export (upright, recorded labels, + frames)",2,1,A: Nov test split (224),78.76744657380387
+"old export (upright, recorded labels, + frames)",2,1,B: course toy photos (10),87.99064283421357
+"old export (upright, recorded labels, + frames)",2,2,A: Nov test split (224),76.23693716373646
+"old export (upright, recorded labels, + frames)",2,2,B: course toy photos (10),90.37377371343348
+"old export (upright, recorded labels, + frames)",10,0,A: Nov test split (224),68.55333527074569
+"old export (upright, recorded labels, + frames)",10,0,B: course toy photos (10),98.93050825671341
+"old export (upright, recorded labels, + frames)",10,1,A: Nov test split (224),71.46653984305436
+"old export (upright, recorded labels, + frames)",10,1,B: course toy photos (10),92.11493592627883
+"old export (upright, recorded labels, + frames)",10,2,A: Nov test split (224),71.69257833262978
+"old export (upright, recorded labels, + frames)",10,2,B: course toy photos (10),95.11890164914203
+constant (new train mean),0,0,A: Nov test split (224),88.0340505151812
+constant (new train mean),0,0,B: course toy photos (10),65.88460887209749
+"new export (as stored, audited labels, + 5 Dec)",2,0,A: Nov test split (224),48.020528470429376
+"new export (as stored, audited labels, + 5 Dec)",2,0,B: course toy photos (10),108.08117572554984
+"new export (as stored, audited labels, + 5 Dec)",2,1,A: Nov test split (224),49.69420215206229
+"new export (as stored, audited labels, + 5 Dec)",2,1,B: course toy photos (10),74.53761938944277
+"new export (as stored, audited labels, + 5 Dec)",2,2,A: Nov test split (224),75.9353046327813
+"new export (as stored, audited labels, + 5 Dec)",2,2,B: course toy photos (10),46.221523670438614
+"new export (as stored, audited labels, + 5 Dec)",10,0,A: Nov test split (224),34.59129908875527
+"new export (as stored, audited labels, + 5 Dec)",10,0,B: course toy photos (10),99.2873834216659
+"new export (as stored, audited labels, + 5 Dec)",10,1,A: Nov test split (224),32.86960433638855
+"new export (as stored, audited labels, + 5 Dec)",10,1,B: course toy photos (10),84.73373859013478
+"new export (as stored, audited labels, + 5 Dec)",10,2,A: Nov test split (224),34.78562480089095
+"new export (as stored, audited labels, + 5 Dec)",10,2,B: course toy photos (10),82.04719583825963
+course toy data (10 photos),2,0,A: Nov test split (224),96.09090292427145
+course toy data (10 photos),2,1,A: Nov test split (224),121.7125296791413
+course toy data (10 photos),2,2,A: Nov test split (224),129.15658639600238
+course toy data (10 photos),10,0,A: Nov test split (224),119.10600295466948
+course toy data (10 photos),10,1,A: Nov test split (224),111.25647201149285
+course toy data (10 photos),10,2,A: Nov test split (224),105.52585580644427

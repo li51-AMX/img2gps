@@ -1,0 +1,26 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# weights and descriptor caches: too large for git, rebuilt by the scripts (README, "What this repository leaves out")
+*.pth
+*.pt
+*.safetensors
+
+# photos and exported datasets (dataset on Hugging Face, raw photos and videos on the team Drive)
+data/images/
+data/hf_dataset/
+data/rot_eval/img/
+data_dec5/images/
+data_download/*
+!data_download/*_SOURCE.txt
+
+# course material, not ours to redistribute
+Proj A Template 2/
+*.pdf
+
+# download logs (contain Drive file and folder ids of the raw data)
+experiments/gdown_resume.log
+experiments/fetch_missing.log

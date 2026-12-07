@@ -1,0 +1,108 @@
+[maxstiles/Img2GPS] 45 shards, 22006 MB, partial=False
+    shard 1/45 done, 339 images, 0 errors, 22s
+    shard 2/45 done, 678 images, 0 errors, 40s
+    shard 3/45 done, 1017 images, 0 errors, 51s
+    shard 4/45 done, 1356 images, 0 errors, 69s
+    shard 5/45 done, 1694 images, 0 errors, 85s
+    shard 6/45 done, 2082 images, 0 errors, 101s
+    shard 7/45 done, 2470 images, 0 errors, 113s
+    shard 8/45 done, 2858 images, 0 errors, 146s
+    shard 9/45 done, 3245 images, 0 errors, 165s
+    shard 10/45 done, 3632 images, 0 errors, 178s
+    shard 11/45 done, 4019 images, 0 errors, 200s
+    download failed (The read operation timed out); retry 1/4
+    shard 12/45 done, 4406 images, 0 errors, 5219s
+    shard 13/45 done, 4793 images, 0 errors, 5236s
+    shard 14/45 done, 5180 images, 0 errors, 5250s
+    shard 15/45 done, 5567 images, 0 errors, 5279s
+    shard 16/45 done, 5954 images, 0 errors, 5308s
+    shard 17/45 done, 6341 images, 0 errors, 5339s
+    shard 18/45 done, 6728 images, 0 errors, 5373s
+    shard 19/45 done, 7115 images, 0 errors, 5389s
+    shard 20/45 done, 7502 images, 0 errors, 5409s
+    shard 21/45 done, 7889 images, 0 errors, 5424s
+    shard 22/45 done, 8276 images, 0 errors, 5451s
+    shard 23/45 done, 8663 images, 0 errors, 5469s
+    shard 24/45 done, 9050 images, 0 errors, 5484s
+    shard 25/45 done, 9437 images, 0 errors, 5496s
+    shard 26/45 done, 9824 images, 0 errors, 5515s
+    shard 27/45 done, 10211 images, 0 errors, 5533s
+    shard 28/45 done, 10598 images, 0 errors, 5549s
+    shard 29/45 done, 10985 images, 0 errors, 5573s
+    shard 30/45 done, 11372 images, 0 errors, 5593s
+    shard 31/45 done, 11759 images, 0 errors, 5609s
+    shard 32/45 done, 12146 images, 0 errors, 5627s
+    shard 33/45 done, 12533 images, 0 errors, 5649s
+    shard 34/45 done, 12920 images, 0 errors, 5662s
+    shard 35/45 done, 13307 images, 0 errors, 5677s
+    shard 36/45 done, 13694 images, 0 errors, 5695s
+    shard 37/45 done, 14081 images, 0 errors, 5712s
+    shard 38/45 done, 14468 images, 0 errors, 5729s
+    shard 39/45 done, 14855 images, 0 errors, 5751s
+    shard 40/45 done, 15242 images, 0 errors, 5766s
+    shard 41/45 done, 15581 images, 0 errors, 5782s
+    shard 42/45 done, 15920 images, 0 errors, 5795s
+    shard 43/45 done, 16259 images, 0 errors, 5814s
+    shard 44/45 done, 16597 images, 0 errors, 5825s
+    shard 45/45 done, 16935 images, 0 errors, 5840s
+[maxstiles/Img2GPS] wrote 16935 rows (0 errors) in 5841s
+[CIS-5190-CIA/Training_images] 1 shards, 395 MB, partial=False
+    shard 1/1 done, 4469 images, 0 errors, 12s
+[CIS-5190-CIA/Training_images] wrote 4469 rows (0 errors) in 12s
+[rwxyzgao/IMG2GPS_ALL] 4 shards, 1434 MB, partial=False
+    shard 1/4 done, 863 images, 0 errors, 22s
+    shard 2/4 done, 1726 images, 0 errors, 41s
+    shard 3/4 done, 2589 images, 0 errors, 57s
+    shard 4/4 done, 3219 images, 0 errors, 73s
+[rwxyzgao/IMG2GPS_ALL] wrote 3219 rows (0 errors) in 73s
+[Xu1358/Image2GPS-Dataset] 12 shards, 5470 MB, partial=False
+    shard 1/12 done, 185 images, 0 errors, 12s
+    shard 2/12 done, 370 images, 0 errors, 26s
+    shard 3/12 done, 609 images, 0 errors, 37s
+    shard 4/12 done, 848 images, 0 errors, 51s
+    shard 5/12 done, 1087 images, 0 errors, 69s
+    shard 6/12 done, 1326 images, 0 errors, 85s
+    shard 7/12 done, 1565 images, 0 errors, 104s
+    shard 8/12 done, 1804 images, 0 errors, 121s
+    shard 9/12 done, 2043 images, 0 errors, 139s
+    shard 10/12 done, 2281 images, 0 errors, 159s
+    shard 11/12 done, 2469 images, 0 errors, 171s
+    shard 12/12 done, 2656 images, 0 errors, 181s
+[Xu1358/Image2GPS-Dataset] wrote 2656 rows (0 errors) in 181s
+[img2gpspenn/training_15] 4 shards, 1763 MB, partial=False
+    shard 1/4 done, 379 images, 0 errors, 18s
+    shard 2/4 done, 757 images, 0 errors, 32s
+    shard 3/4 done, 1135 images, 0 errors, 46s
+    shard 4/4 done, 1513 images, 0 errors, 55s
+[img2gpspenn/training_15] wrote 1513 rows (0 errors) in 55s
+[img2gpspenn/validation_15] 1 shards, 381 MB, partial=False
+    shard 1/1 done, 325 images, 0 errors, 9s
+[img2gpspenn/validation_15] wrote 325 rows (0 errors) in 9s
+[img2gpspenn/testing_15] 1 shards, 363 MB, partial=False
+    shard 1/1 done, 324 images, 0 errors, 12s
+[img2gpspenn/testing_15] wrote 324 rows (0 errors) in 12s
+[mhedlund/CIS5190IMG2GPS] 16 shards, 7446 MB, partial=False
+    shard 1/16 done, 109 images, 0 errors, 15s
+    shard 2/16 done, 218 images, 0 errors, 31s
+    shard 3/16 done, 327 images, 0 errors, 43s
+    shard 4/16 done, 436 images, 0 errors, 61s
+    shard 5/16 done, 545 images, 0 errors, 74s
+    shard 6/16 done, 654 images, 0 errors, 87s
+    shard 7/16 done, 763 images, 0 errors, 102s
+    shard 8/16 done, 872 images, 0 errors, 118s
+    shard 9/16 done, 981 images, 0 errors, 142s
+    shard 10/16 done, 1090 images, 0 errors, 168s
+    shard 11/16 done, 1199 images, 0 errors, 191s
+    shard 12/16 done, 1308 images, 0 errors, 216s
+    shard 13/16 done, 1416 images, 0 errors, 231s
+    shard 14/16 done, 1500 images, 0 errors, 251s
+    shard 15/16 done, 1584 images, 0 errors, 261s
+    shard 16/16 done, 1667 images, 0 errors, 277s
+[mhedlund/CIS5190IMG2GPS] wrote 1667 rows (0 errors) in 277s
+[daihaoda/5190-img2gps] 13 shards, 5855 MB, partial=False
+    shard 1/13 done, 70 images, 0 errors, 9s
+    shard 2/13 done, 140 images, 0 errors, 24s
+    shard 3/13 done, 212 images, 0 errors, 93s
+    shard 4/13 done, 284 images, 0 errors, 169s
+/opt/local/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-wjlrftax', '/mp-m1dmnbkl', '/mp-criuj4th', '/mp-91il6_j0', '/mp-zr7lp1mg'}
+  warnings.warn(

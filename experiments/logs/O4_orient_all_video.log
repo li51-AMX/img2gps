@@ -1,0 +1,13 @@
+  ep  1 loss 0.4582
+  ep  2 loss 0.1440
+  ep  3 loss 0.1070
+  ep  4 loss 0.0844
+  ep  5 loss 0.0570
+  ep  6 loss 0.0542
+  ep  7 loss 0.0470
+  ep  8 loss 0.0325
+  ep  9 loss 0.0295
+  ep 10 loss 0.0233
+{
+ "train_s": 264.5326030254364
+}

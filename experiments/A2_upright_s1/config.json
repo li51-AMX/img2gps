@@ -1,0 +1,41 @@
+{
+  "name": "A2_upright_s1",
+  "preset": "baseline",
+  "train_csv": "train.csv",
+  "val_csv": "val.csv",
+  "test_csv": "",
+  "arch": "resnet18",
+  "target": "latlon_std",
+  "loss": "mse",
+  "optimizer": "adam",
+  "lr": 0.001,
+  "head_lr_mult": 1.0,
+  "weight_decay": 0.0,
+  "sched": "step",
+  "warmup_epochs": 0,
+  "step_size": 5,
+  "gamma": 0.1,
+  "epochs": 2,
+  "batch_size": 32,
+  "aug": "none",
+  "exif_transpose": true,
+  "dropout": 0.0,
+  "clip": 0.0,
+  "seed": 1,
+  "workers": 6,
+  "device": "mps",
+  "limit_train": 0,
+  "save": false,
+  "notes": "",
+  "n_train": 1031,
+  "n_params": 11177538,
+  "codec": "latlon_std",
+  "latlon_mean": [
+    39.951672782627455,
+    -75.19139573229853
+  ],
+  "latlon_std": [
+    0.0006614941620196428,
+    0.0006971812027738427
+  ]
+}
