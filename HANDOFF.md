@@ -13,7 +13,7 @@ must show the exploratory component), code, and the Hugging Face dataset link.
 |---|---|
 | Leaderboard | Best own-data score is **9.7 m**, from `submission_ensemble_dec5/`, uploaded 5 Dec 23:35 UTC (before: 17.6 m, `submission/`). |
 | Next upload | Candidate: `submission_ensemble_dec6/` (adds the 703 photos of 6 Dec; README section 10). Offline a little better on the 3 Dec frames (10.6 vs 11.0 m) and covers new places; worse only where no gallery photo exists. The team decides; tell everyone before uploading. |
-| F3 entry (8.3 m, trained on earlier cohorts' data, forbidden) | Withdrawn in the README. Staff need a private Ed post asking them to remove it; confirm it was sent. |
+| F3 entry (8.3 m, trained on earlier cohorts' data, forbidden) | Withdrawn in the README. Still listed on the leaderboard (staff were not asked to remove it); the report's page-1 notice says it is invalid and that our valid score is 9.73 m. |
 | Exploratory component | Done (README sections 8–9): auditing and repairing our GPS labels, now confirmed by the independent test on the 5 Dec photos. |
 | New photos | 5 Dec: 269 photos at zones A/B, in `submission_ensemble_dec5/` (README section 9). 6 Dec: 703 photos over the middle and south (zones C, E and between), in `submission_ensemble_dec6/` (README section 10). Still empty: the north sidewalk of Walnut St and the far sidewalk of zone D. |
 | Report and video | Not started. Section 7 maps report parts to README sections and figures. |

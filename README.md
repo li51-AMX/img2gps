@@ -276,7 +276,7 @@ Submissions" panel; version mapping inferred from time stamps and inference spee
 |---|---|---|---|
 | 2026-10-30 15:41 | first checkpoint submission (alias LuckyThree) | 63.4 m | 11 ms/img |
 | 2026-11-30 16:37 | ConvNeXt-T regression on our photos | 42.3 m | 32 ms/img |
-| 2026-12-01 02:12 | F3: + earlier cohorts' public data — **withdrawn** (section 6), removal requested | 8.3 m | 35 ms/img |
+| 2026-12-01 02:12 | F3: + earlier cohorts' public data — **withdrawn** (section 6); still listed on the leaderboard, not our result | 8.3 m | 35 ms/img |
 | 2026-12-03 20:11 | + orientation net | 44.7 m | 37 ms/img |
 | 2026-12-04 03:30 | `submission_v4_video/`: regression on photos + video frames, averaged with DINOv2 retrieval | 36.6 m | 117 ms/img |
 | 2026-12-04 05:56 | `submission/`: MegaLoc place-recognition retrieval over our photos | 17.6 m | 230 ms/img |
