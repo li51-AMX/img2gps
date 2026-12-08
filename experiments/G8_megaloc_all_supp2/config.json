@@ -1,0 +1,10 @@
+{
+  "name": "G8_megaloc_all_supp2",
+  "csv": "all_supp2.csv",
+  "arch": "megaloc",
+  "device": "auto",
+  "kind": "gallery",
+  "n": 2454,
+  "dim": 8448,
+  "built_from": "G6_megaloc_all_supp (all_supp.csv rows) + experiments/feats/megaloc/supp2_dec6.pt (cached by eval_retrieval.py; identical to build_gallery.py output, cosine >= 0.999997 checked on supp_dec5)"
+}

@@ -8,6 +8,8 @@ the course's toy data (README section 5). Uses `Proj A Template 2/tested baselin
 Test photos are stored as the iPhone writes them (landscape pixels + EXIF 6), like the toy data:
   A. our 16-17 Nov test split (224 photos, capture points not in any train split), truth = audited labels
   B. the course's 10 toy photos (another photographer, phone and season)
+  C. the 3 Dec video_test frames (409 frames at spots held out from the video split; another day than every
+     photo), taken from data/hf_dataset/video/ where they are stored like the toy data
 
     .venv/bin/python -I scripts/check_dataset_baseline.py \
         --train "v2 export=data/hf_dataset/train" --train "toy data=Proj A Template 2/train"
@@ -55,6 +57,14 @@ def main() -> None:
     ta["file_name"] = [str(ROOT / "data" / f) for f in ta.file_name]
     ta.to_csv(out / "eval_nov_test.csv", index=False)
     tests_src = {"A: Nov test split": out / "eval_nov_test.csv", "B: course toy photos": TOY}
+    vmeta = ROOT / "data" / "hf_dataset" / "video" / "metadata.csv"
+    if vmeta.exists():  # C: 3 Dec frames at held-out spots, stored like the toy data (another day than every photo)
+        clips = set(pd.read_csv(ROOT / "data" / "video_test.csv")["clip"])
+        vt = pd.read_csv(vmeta)
+        vt = vt[vt.video_clip.isin(clips)][["file_name", "Latitude", "Longitude"]].copy()
+        vt["file_name"] = [str(vmeta.parent / f) for f in vt.file_name]
+        vt.to_csv(out / "eval_video_test.csv", index=False)
+        tests_src["C: 3 Dec video_test frames"] = out / "eval_video_test.csv"
 
     dev = T.resolve_device()
     tests, rows = {}, []

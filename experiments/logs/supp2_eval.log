@@ -1,0 +1,36 @@
+/Users/l/CIS5190/REAL_project/scripts/eval_supp2.py:128: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  G["mean_of_three"] = G[["dec6_vs_deployed", "dec5_vs_older_plus_dec6", "frames_vs_full"]].mean(1)
+1. 6 Dec photos vs the deployed gallery (1,751 photos), ensemble k=5:  18.1 m (median  8.5, > 25 m  21 %, n=703)
+   MegaLoc k=1:  18.4 m (median  9.8, > 25 m  19 %, n=703)
+   zone C    :  10.9 m (median  9.1, > 25 m   8 %, n=133)
+   zone E    :  30.0 m (median  8.7, > 25 m  35 %, n=158)
+   zone B    :   5.7 m (median  6.0, > 25 m   0 %, n=8)
+   zone other:  16.1 m (median  8.2, > 25 m  21 %, n=404)
+   nearest gallery photo 0-10 m away:   8.2 m (median  6.1, > 25 m   6 %, n=500)
+   nearest gallery photo 10-20 m away:  42.9 m (median 28.7, > 25 m  53 %, n=165)
+   nearest gallery photo 20-40 m away:  40.7 m (median 34.2, > 25 m  87 %, n=38)
+
+2. adding the 6 Dec photos, queries from other days (mean error, m)
+setting                      ensemble k=5 (deployed)  MegaLoc k=1
+5 Dec photos: older                            30.73        25.17
+5 Dec photos: older + 6 Dec                    38.22        29.08
+3 Dec frames: deployed                         11.25        12.45
+3 Dec frames: + 6 Dec                          10.88        12.23
+video_test: deployed                           12.03        14.17
+video_test: + 6 Dec                            11.87        14.39
+staff: deployed                                18.78        20.27
+staff: + 6 Dec                                 19.52        21.79
+
+3. settings, three independent cross-day sets (best 10 by their mean)
+ megaloc_weight  k  tau  dec6_vs_deployed  dec5_vs_older_plus_dec6  frames_vs_full  mean_of_three
+            1.0  5 0.01             17.19                    29.07           11.66          19.30
+            1.0 10 0.01             17.08                    29.23           11.66          19.32
+            1.0  3 0.01             17.39                    28.96           11.68          19.35
+            1.0 10 0.00             17.52                    28.63           11.89          19.35
+            1.0  5 0.00             17.57                    28.63           11.89          19.37
+            1.0  3 0.00             17.67                    28.67           11.87          19.40
+            1.0  3 0.02             17.19                    29.55           11.56          19.43
+            1.0  5 0.02             17.00                    30.14           11.54          19.56
+            1.0  3 0.05             17.20                    30.46           11.69          19.78
+            1.0 10 0.02             16.94                    30.98           11.70          19.88
+deployed: 0.5 5 0.02 18.12 38.22 10.88 22.4

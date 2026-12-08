@@ -14,6 +14,7 @@ data/images/
 data/hf_dataset/
 data/rot_eval/img/
 data_dec5/images/
+data_dec6/images/
 data_download/*
 !data_download/*_SOURCE.txt
 
@@ -24,3 +25,12 @@ Proj A Template 2/
 # download logs (contain Drive file and folder ids of the raw data)
 experiments/gdown_resume.log
 experiments/fetch_missing.log
+
+# presentation drafts (submitted on Gradescope, not part of the code)
+*.pptx
+slides_brief/
+slides_brief.zip
+
+# demo grids whose matched photos show passers-by (seed 1 is the one used)
+experiments/demo/*_seed0.png
+experiments/demo/*_seed2.png

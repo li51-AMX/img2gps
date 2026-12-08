@@ -8,6 +8,7 @@ REAL_project/
 ├── submission/            <- what goes to the leaderboard: orientation fix + nearest-neighbour retrieval over
 │                             our photos with the MegaLoc place-recognition descriptor (section 7, Dec 4)
 ├── submission_ensemble/   <- MegaLoc + BoQ descriptors averaged (713 MB): best on every check, ~1 m
+├── submission_ensemble_dec6/  <- candidate (section 10): the same + the 703 photos of 6 Dec (2,454 photos), not uploaded
 ├── submission_ensemble_dec5/  <- ON THE LEADERBOARD (9.7 m, 5 Dec): ensemble, gallery = older photos with repaired labels + the 5 Dec
 │                             photos (1,751 photos; section 9)
 ├── submission_ensemble_repaired/  <- the same with repaired GPS labels in the gallery (section 8; not uploaded)
@@ -36,10 +37,12 @@ REAL_project/
 │   │                         visual matches across sessions) -> data/label_audit.csv, repaired galleries
 │   ├── eval_label_repair.py  section 8 evaluation: recorded vs repaired labels, ablations, sensitivity
 │   ├── eval_new_photos.py  section 9: the 5 Dec photos as independent test, repair check, gallery update
+│   ├── eval_supp2.py       section 10: the 6 Dec photos as independent test; does adding them help on other days
 │   ├── import_hf.py       public Img2GPS datasets from Hugging Face -> data/images/hf + data/hf_meta
 │   ├── merge_hf.py        region / orientation / video-frame filters + dedupe -> data/ext_*.csv
 │   ├── summarize_results.py  experiments/results.csv -> experiments/RESULTS.md
 │   ├── check_dataset_baseline.py  section 5: the course baseline trained on a dataset export vs the toy data
+│   ├── demo_predict.py     the leaderboard package on a few unseen photos: predictions, matches, figure (video demo)
 │   └── export_hf_dataset.py  Hugging Face imagefolder export (data/hf_dataset), v2 of 6 Dec
 ├── HANDOFF.md             short guide for teammates: setup, evaluation protocol, rules, next ideas
 ├── THIRD_PARTY_LICENSES.txt  MegaLoc / BoQ (MIT), DINOv2 (Apache-2.0) weights shipped in model.pth
@@ -60,7 +63,7 @@ splits, the figures and the small run records (configs, metrics, logs, saved pre
   with `scripts/convert_vpr_weights.py`, `scripts/train_orient.py`, `scripts/build_gallery.py` and
   `scripts/make_submission.py` (commands in Reproduce and section 9).
 * The photos (`data/images/`, 1.1 GB) and the exported dataset (`data/hf_dataset/`). The dataset is on Hugging
-  Face (link in the report); the raw HEIC photos and videos are on the team's Drive (`data_download/*_SOURCE.txt`).
+  Face (https://huggingface.co/datasets/AMXium/img2gps_ladybugs); the raw HEIC photos and videos are on the team's Drive (`data_download/*_SOURCE.txt`).
 * The pretrained MegaLoc, BoQ and DINOv2 weights (`data_download/pretrained/`): the authors' releases, see
   `THIRD_PARTY_LICENSES.txt`.
 * `Proj A Template 2/` (course template, evaluator, baseline and toy photos) and the course handout: course
@@ -319,17 +322,20 @@ dataset card and two configs.
 
 | config / split | images | capture points |
 |---|---|---|
-| default / train | 1,214 (183 of 5 Dec) | 145 |
-| default / validation | 260 (43 of 5 Dec) | 34 |
-| default / test | 267 (43 of 5 Dec) | 32 |
+| default / train | 1,704 (183 of 5 Dec, 490 of 6 Dec) | 223 |
+| default / validation | 363 (43 of 5 Dec, 103 of 6 Dec) | 50 |
+| default / test | 377 (43 of 5 Dec, 110 of 6 Dec) | 49 |
 | video_frames / train | 2,117 frames | 89 clips |
 
 * **Images are stored as the iPhone writes them**: the photos are copied byte for byte from `data/images/`
   (landscape pixels + EXIF Orientation = 6), the same format as the course's toy data. The video frames are
   stored the same way. v1 had baked the rotation into the pixels and removed the tag.
 * **Labels are the audited ones** (section 8). The phone's fix stays in `Latitude_gps` / `Longitude_gps`, with
-  `label_repaired` and `repair_moved_m`. 38 labels differ (train 29, validation 4, test 5).
-* The 269 photos of 5 Dec are included, split by capture point (`data_dec5/{train,val,test}.csv`).
+  `label_repaired` and `repair_moved_m`. 39 labels differ (train 30, validation 4, test 5): the 38 of section 8 and
+  one 6 Dec photo (section 10).
+* The 269 photos of 5 Dec and the 703 of 6 Dec are included, split by capture point (`data_dec5/`, `data_dec6/`
+  `{train,val,test}.csv`). Re-exported 6 Dec evening with the 6 Dec photos; the baseline check below was run on
+  the export of that afternoon (without them).
 * The video frames are a separate config, so the default train split holds photos only.
 * The course's 10 starter photos are not ours and are not exported.
 
@@ -360,15 +366,32 @@ Mean error in metres (mean over 3 seeds; ± = std):
   toy-trained baseline beats ours on the 5 Dec photos, which lie 54 m from that spot (61 vs 94–98 m,
   `check1_format.csv`), while on the region-wide test it is 111 m away.
 
+**Final export (with the 5 and 6 Dec photos; 1,704 training photos)**, same check plus a test from another day: the
+409 frames of 3 Dec at held-out spots (`video_test`, from the `video_frames` config, stored like the toy data).
+Mean error in metres, 3 seeds (`experiments/dataset_check/check3_final.csv`):
+
+| trained on | epochs | our test split (224) | 3 Dec video_test frames (409) | course toy photos (10) |
+|---|---|---|---|---|
+| constant (mean of our photos) | – | 85.3 | 124.7 | 78.6 |
+| course toy data (10 photos) | 2 / 10 | 115.7 / 112.0 | 156.6 / 137.0 | – |
+| **our final export** | 2 / 10 | **51.9 ± 3.9 / 32.8 ± 1.6** | **107.7 ± 10.2 / 101.6 ± 10.7** | **64.9 ± 10.6 / 75.8 ± 5.2** |
+
+* Our data beats the toy data and the constant on every test set (on our test split by 60–70 % against the toy data).
+* The 6 Dec photos help the baseline too: test split 34.1 → 32.8 m and toy photos 76.3 / 88.7 → 64.9 / 75.8 m
+  (2 / 10 epochs), so the baseline now beats the constant on the staff's own photos.
+* On another day (3 Dec frames, daylight to night) the baseline stays near 100 m: its short recipe (ResNet-18,
+  MSE, no augmentation, 2–10 epochs) does not carry across days. Our own regression reached 39–45 m on these frames
+  (section 7) and our retrieval model 12 m.
+
 Records: `experiments/dataset_check/` (`check1_format.csv`: same photos as stored vs upright;
-`check2_exports.csv`: the table above). The old export script is not kept; v1 = upright pixels, recorded
+`check2_exports.csv`: the v1/v2 table; `check3_final.csv`: the final export). The old export script is not kept; v1 = upright pixels, recorded
 labels, frames in train.
 
 Upload with a team account:
 
 ```bash
 .venv/bin/pip install -U huggingface_hub && huggingface-cli login
-huggingface-cli upload <hf-user>/<dataset-name> data/hf_dataset . --repo-type dataset
+huggingface-cli upload AMXium/img2gps_ladybugs data/hf_dataset . --repo-type dataset
 ```
 
 ## 6. Pooling public datasets from earlier cohorts — WITHDRAWN
@@ -926,4 +949,80 @@ zones C, D and E are still empty (`data/collection_targets.csv`, priorities 3–
 .venv/bin/python -I scripts/eval_new_photos.py                      # sections 1-5 above
 .venv/bin/python -I scripts/make_submission.py --retrieval G6_megaloc_all_supp_repaired,G7_boq_all_supp_repaired \
     --orient O4_orient_all_video --retrieval-k 5 --retrieval-tau 0.02 --out submission_ensemble_dec5
+```
+
+## 10. New photos of 6 Dec: independent test, and whether to add them
+
+**Data.** 703 photos (722 raw; 19 byte-identical duplicates removed) taken on 6 Dec, 13:18–14:32, with an iPhone 17
+Pro, at 111 capture points over the middle and south of the region: zone C 133, zone E 158, zone B 8, elsewhere 404.
+They cover 26 of the 51 priority-2 and 22 of the 31 priority-3 collection targets. The phone reported a median GPS
+accuracy of 13.8 m (5 Dec: 7 m). 203 photos lie 10–40 m from the nearest older photo, i.e. in gaps of the gallery.
+Files: `data/supp2_dec6.csv` (capture points 214–324), `data/images/supplement2/`, `data/all_supp2.csv`,
+`data_dec6/` (build_dataset + clean_and_split output).
+
+**Label audit with the new photos** (`audit_gps_labels.py --csv all_supp2.csv`). The 38 repairs of section 8 come
+out identical (0.00 m change). One new photo is flagged: IMG_8758, labelled 37 m from the photo taken 10 s later,
+which nobody can walk; the audit moves it to the time interpolation of its neighbours.
+
+**1. Independent test of the leaderboard package** (`submission_ensemble_dec5`, end to end on CPU, the new photos
+were never seen): **18.8 m** mean, median 8.5 m, 78 % within 25 m. Retrieval only, by place:
+
+| new photos | mean error |
+|---|---|
+| zone C / zone E / elsewhere | 10.9 / 30.0 / 16.1 m |
+| nearest gallery photo < 10 m away (500 photos) | 8.2 m |
+| 10–20 m away (165) | 42.9 m |
+| 20–40 m away (38) | 40.7 m |
+
+Coverage decides again: next to a gallery photo the model is as good as on the frames of 3 Dec.
+
+**2. Does adding them help on other days?** (`scripts/eval_supp2.py`, retrieval only, ensemble k = 5.) Queries that
+share no day with the 6 Dec photos:
+
+| queries | without 6 Dec | with 6 Dec |
+|---|---|---|
+| 3 Dec frames (1,830) | 11.25 | **10.88** |
+| … zone C / zone E frames | 15.6 / 7.5 | **14.1 / 6.7** |
+| … video_test | 12.03 | **11.87** |
+| 5 Dec photos (269), against the older photos | **30.7** | 38.2 |
+| … of which a confident match exists (best similarity ≥ 0.25, 145) | 6.0 | 6.0 |
+| … of which none does (124) | **59.6** | 75.9 |
+| course-staff photos (10) | **18.8** | 19.5 |
+
+* The new photos help where they are (zones C and E of the 3 Dec frames) and change nothing for queries that have
+  a confident match.
+* All of the loss on the 5 Dec photos comes from queries without any matching gallery photo: the north sidewalk of
+  Walnut St, never photographed. Their prediction is the position of an unrelated photo (best similarity ~0.17,
+  headings ~90° apart); the 6 Dec photos are new, distant distractors for them (errors 100–190 m → up to 230 m).
+* The staff photos move both ways (three better, two worse): within noise for 10 photos.
+* Tried and rejected: hedging low-confidence queries (best similarity below 0.2–0.3) towards the gallery's
+  geometric median or a smoothed top-20. Similarity does not separate right from wrong matches well enough
+  (many correct 3 Dec matches score below 0.25); the median fallback makes every set worse, the smoothed one is
+  mixed.
+* Settings (`experiments/supp2_settings.csv`): MegaLoc alone (w = 1, k = 5, tau = 0.01) has the best mean over the
+  three independent sets (19.3 vs 22.4 m), entirely because of the 5 Dec queries without a match; the ensemble is
+  better on the 3 Dec frames (10.9 vs 11.7 m). Kept the deployed setting.
+
+**3. Package** `submission_ensemble_dec6/` (ensemble, gallery G8/G9_all_supp2_repaired = 2,454 photos, 753 MB), end to
+end on CPU: video_train **10.61 m** (median 8.2, 95 % within 25 m; dec5: 11.04), video_test **11.99 m** (12.16),
+the 703 new photos randomly rotated 0.07 m (all turned upright; the one repaired photo keeps its audited label). Speed
+equal to dec5 measured in the same session (~390 ms/img on our M4 that evening; 444 ms/img for dec5 on the backend).
+Not uploaded.
+
+**Reading.** dec6 is a little better on the largest independent set (3 Dec frames) and covers new places; it is worse
+only for photos taken where no gallery photo exists, and the 9.7 m leaderboard score implies the hidden photos have
+few of those. Expected effect on the leaderboard: small, probably positive, not guaranteed.
+
+```bash
+# raw HEIC: supplement2/ of the team Drive dataset folder -> data_download/Dataset_dec6/Dataset/supplement2/
+.venv/bin/python -I scripts/build_dataset.py --raw data_download/Dataset_dec6/Dataset --starter "" --out data_dec6
+.venv/bin/python -I scripts/clean_and_split.py --data data_dec6   # then: data_dec6/all.csv -> data/supp2_dec6.csv
+                                                                  # (capture points + 214), images -> data/images/supplement2
+.venv/bin/python -I scripts/eval_retrieval.py --arch megaloc --queries supp2_dec6.csv --k 5 --tau 0.02   # caches the
+.venv/bin/python -I scripts/eval_retrieval.py --arch boq --queries supp2_dec6.csv --k 5 --tau 0.02       # descriptors
+# G8/G9_all_supp2 = G6/G7_all_supp + those cached descriptors (identical to build_gallery.py --csv all_supp2.csv)
+.venv/bin/python -I scripts/audit_gps_labels.py --csv all_supp2.csv --galleries G8_megaloc_all_supp2,G9_boq_all_supp2 --write-galleries
+.venv/bin/python -I scripts/eval_supp2.py
+.venv/bin/python -I scripts/make_submission.py --retrieval G8_megaloc_all_supp2_repaired,G9_boq_all_supp2_repaired \
+    --orient O4_orient_all_video --retrieval-k 5 --retrieval-tau 0.02 --out submission_ensemble_dec6
 ```

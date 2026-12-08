@@ -12,10 +12,10 @@ must show the exploratory component), code, and the Hugging Face dataset link.
 | item | status |
 |---|---|
 | Leaderboard | Best own-data score is **9.7 m**, from `submission_ensemble_dec5/`, uploaded 5 Dec 23:35 UTC (before: 17.6 m, `submission/`). |
-| Next upload | None planned. Upload again only after a real change (e.g. new photos), checked offline first, and tell the team. |
+| Next upload | Candidate: `submission_ensemble_dec6/` (adds the 703 photos of 6 Dec; README section 10). Offline a little better on the 3 Dec frames (10.6 vs 11.0 m) and covers new places; worse only where no gallery photo exists. The team decides; tell everyone before uploading. |
 | F3 entry (8.3 m, trained on earlier cohorts' data, forbidden) | Withdrawn in the README. Staff need a private Ed post asking them to remove it; confirm it was sent. |
 | Exploratory component | Done (README sections 8–9): auditing and repairing our GPS labels, now confirmed by the independent test on the 5 Dec photos. |
-| New photos | 269 photos at zones A/B taken on 5 Dec, processed and in the gallery of `submission_ensemble_dec5/` (README section 9). The far sidewalks of C, D and E are still empty. |
+| New photos | 5 Dec: 269 photos at zones A/B, in `submission_ensemble_dec5/` (README section 9). 6 Dec: 703 photos over the middle and south (zones C, E and between), in `submission_ensemble_dec6/` (README section 10). Still empty: the north sidewalk of Walnut St and the far sidewalk of zone D. |
 | Report and video | Not started. Section 7 maps report parts to README sections and figures. |
 | Hugging Face dataset | Re-exported 6 Dec (README section 5): photos stored as the iPhone writes them, audited labels, 5 Dec photos included, video frames as a second config. The course baseline trained on it: 34 m on our test split vs 112 m with the course toy data. **Upload it with a team account** and put the link in the report. |
 
@@ -43,6 +43,7 @@ There is no regression network any more: blending one in made results worse on o
 
 | package | what | size | CPU time | video_test* | starter* | use |
 |---|---|---|---|---|---|---|
+| `submission_ensemble_dec6/` | the same + 6 Dec photos (2,454) | 753 MB | ≈ dec5 | § | § | candidate, not uploaded |
 | **`submission_ensemble_dec5/`** | ensemble, repaired labels + 5 Dec photos (1,751) | 724 MB | 312 ms/img | ‡ | ‡ | **on the leaderboard: 9.7 m** |
 | `submission_ensemble/` | MegaLoc + BoQ | 713 MB | 336 ms/img | **15.1** | **20.1** | superseded |
 | `submission/` | MegaLoc | 487 MB | 169 ms/img | 16.1 | 21.2 | leaderboard 17.6 m (4 Dec); fallback if 724 MB is too big |
@@ -57,6 +58,7 @@ ensemble takes about 40 s on our CPU (the limit is 7 minutes).
 ‡ End to end with the final gallery: video_train 11.04 m (as recorded: 15.28), video_test 12.16 m (11.59; one night
 clip got worse), staff photos 18.8 m (19.0). On the 5 Dec photos, the repair alone takes the older gallery from 47.5
 to 31.0 m (README section 9).
+§ End to end: video_train 10.61 m, video_test 11.99 m; the 6 Dec photos themselves scored 18.8 m with dec5 (independent test). On the 5 Dec photos the larger gallery is worse (30.7 → 38.2 m), all of it from photos with no matching gallery photo (README section 10).
 
 **To upload:** the three files of one package (not `__pycache__`). Use one Group ID for the whole team and post
 in the team chat before every upload.

@@ -1,0 +1,37 @@
+train,epochs,seed,test,mean_m
+constant (final export (with 5+6 Dec) mean),0,0,A: Nov test split,85.34116564079105
+constant (final export (with 5+6 Dec) mean),0,0,B: course toy photos,78.64113878806094
+constant (final export (with 5+6 Dec) mean),0,0,C: 3 Dec video_test frames,124.70348458952202
+final export (with 5+6 Dec),2,0,A: Nov test split,47.532518562034205
+final export (with 5+6 Dec),2,0,B: course toy photos,58.291810542358654
+final export (with 5+6 Dec),2,0,C: 3 Dec video_test frames,100.1507135892283
+final export (with 5+6 Dec),2,1,A: Nov test split,55.15961831299592
+final export (with 5+6 Dec),2,1,B: course toy photos,59.17146227865679
+final export (with 5+6 Dec),2,1,C: 3 Dec video_test frames,103.71738330981111
+final export (with 5+6 Dec),2,2,A: Nov test split,53.0250989599651
+final export (with 5+6 Dec),2,2,B: course toy photos,77.0990900673155
+final export (with 5+6 Dec),2,2,C: 3 Dec video_test frames,119.24894665754339
+final export (with 5+6 Dec),10,0,A: Nov test split,34.30120319416649
+final export (with 5+6 Dec),10,0,B: course toy photos,80.44797381205078
+final export (with 5+6 Dec),10,0,C: 3 Dec video_test frames,97.42417306561707
+final export (with 5+6 Dec),10,1,A: Nov test split,31.153917833045266
+final export (with 5+6 Dec),10,1,B: course toy photos,70.17241758255875
+final export (with 5+6 Dec),10,1,C: 3 Dec video_test frames,93.72748193048164
+final export (with 5+6 Dec),10,2,A: Nov test split,32.85573121216467
+final export (with 5+6 Dec),10,2,B: course toy photos,76.89487016165774
+final export (with 5+6 Dec),10,2,C: 3 Dec video_test frames,113.748305761481
+constant (course toy data mean),0,0,A: Nov test split,110.43536031026224
+constant (course toy data mean),0,0,B: course toy photos,20.204171745255362
+constant (course toy data mean),0,0,C: 3 Dec video_test frames,140.23253490395027
+course toy data,2,0,A: Nov test split,96.09090292427145
+course toy data,2,0,C: 3 Dec video_test frames,140.19504464524874
+course toy data,2,1,A: Nov test split,121.7125296791413
+course toy data,2,1,C: 3 Dec video_test frames,174.21579921134034
+course toy data,2,2,A: Nov test split,129.15658639600238
+course toy data,2,2,C: 3 Dec video_test frames,155.39449414958227
+course toy data,10,0,A: Nov test split,119.10600295466948
+course toy data,10,0,C: 3 Dec video_test frames,140.7611653550263
+course toy data,10,1,A: Nov test split,111.25647201149285
+course toy data,10,1,C: 3 Dec video_test frames,131.39403288091583
+course toy data,10,2,A: Nov test split,105.52585580644427
+course toy data,10,2,C: 3 Dec video_test frames,138.79523246892424
